@@ -21,8 +21,11 @@
   nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
   .logo{font-weight:800;font-size:21px;letter-spacing:-.03em;text-decoration:none;display:flex;align-items:center;gap:8px}
-  .logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--green),#0ea5e9);display:inline-block}
-  .logo b{color:var(--green)}
+  .logo{gap:10px}
+  .logo .mk{width:34px;height:34px;flex:none;border-radius:10px;box-shadow:0 6px 16px rgba(14,165,164,.28),0 1px 0 rgba(255,255,255,.6) inset;transition:transform .3s}
+  .logo:hover .mk{transform:rotate(-6deg) scale(1.05)}
+  .logo .wm{font-size:22px;font-weight:800;letter-spacing:-.035em;color:#0b1b2b}
+  .logo b{font-weight:800;background:linear-gradient(90deg,#16a34a,#0ea5a4 60%,#0284c7);-webkit-background-clip:text;background-clip:text;color:transparent}
   .links{display:flex;gap:28px;font-size:15px;font-weight:600;color:var(--muted)}
   .links a{text-decoration:none}
   .links a:hover{color:var(--ink)}
@@ -237,7 +240,7 @@
   .hero .wrap{position:relative;z-index:1;grid-template-columns:1fr 1fr}
   .hero .pill{background:#fff;color:var(--green);border-color:rgba(22,163,74,.25);box-shadow:0 6px 18px rgba(22,163,74,.08)}
   .hero h1{color:var(--navy);font-size:clamp(38px,5vw,62px)}
-  .hero h1 em{background:linear-gradient(90deg,var(--green),#0ea5e9);-webkit-background-clip:text;background-clip:text}
+  .hero h1 em{background:none;-webkit-text-fill-color:currentColor;color:var(--green)}
   .hl{list-style:none;padding:0;margin:0 0 34px;display:grid;gap:12px}
   .hl li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;color:#334155;font-weight:500}
   .hl li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:2px}
@@ -411,7 +414,7 @@
 <body data-lang="en">
 
 <nav><div class="wrap">
-  <a class="logo" href="#"><i></i><span>Drop<b>Bridge</b></span></a>
+  <a class="logo" href="#"><svg class="mk" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset=".55" stop-color="#0ea5a4"/><stop offset="1" stop-color="#0284c7"/></linearGradient><linearGradient id="lg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="url(#lg1)"/><rect x="1" y="1" width="62" height="62" rx="16" fill="url(#lg2)"/><path d="M14 43 A18 20 0 0 1 50 43" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><path d="M10 43H54" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><path d="M23 27.6V43M32 23V43M41 27.6V43" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/><path d="M10 50H54" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".35"/></svg><span class="wm">Drop<b>Bridge</b></span></a>
   <div class="links">
     <a href="#services"><span class="en">Services</span><span class="tr">Hizmetler</span></a>
     <a href="#branding"><span class="en">Branding</span><span class="tr">Markalaşma</span></a>
