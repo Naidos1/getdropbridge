@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DropBridge · Your private dropshipping agent in China</title>
+<meta name="description" content="Sourcing, quality check, packing and worldwide shipping from China. Send your product links and get a quote on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0d1b2a;--navy2:#13263b;--ink:#0f172a;--muted:#5b6578;--line:#e5e8ee;--bg:#f6f7fb;--green:#16a34a;--green2:#22c55e;--soft:#ecfdf3;}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  [data-lang="tr"] .en,[data-lang="en"] .tr{display:none}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{font-weight:800;font-size:21px;letter-spacing:-.03em;text-decoration:none;display:flex;align-items:center;gap:8px}
+  .logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--green),#0ea5e9);display:inline-block}
+  .logo b{color:var(--green)}
+  .links{display:flex;gap:28px;font-size:15px;font-weight:600;color:var(--muted)}
+  .links a{text-decoration:none}
+  .links a:hover{color:var(--ink)}
+  .right{display:flex;gap:10px;align-items:center}
+  .lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .lang button{border:0;background:#fff;padding:7px 10px;font:600 13px inherit;cursor:pointer;color:var(--muted)}
+  .lang button.on{background:var(--navy);color:#fff}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:0;font-size:15px;cursor:pointer;font-family:inherit;transition:.15s}
+  .btn:hover{background:#15803d;transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3)}
+  .btn.ghost:hover{background:rgba(255,255,255,.08)}
+  .btn.sm{padding:9px 16px;font-size:14px}
+
+  /* hero */
+  .hero{background:radial-gradient(1200px 500px at 85% -10%,#1d4d3a 0%,transparent 60%),linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;padding:80px 0 96px;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(34,197,94,.12);color:#86efac;border:1px solid rgba(34,197,94,.3);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:22px}
+  .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green2);box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+  h1{font-size:clamp(36px,5vw,58px);line-height:1.05;letter-spacing:-.035em;margin:0 0 20px;font-weight:800}
+  h1 em{font-style:normal;background:linear-gradient(90deg,#4ade80,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:18px;color:#b8c4d6;max-width:540px;margin:0 0 32px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .ticks{display:flex;gap:22px;flex-wrap:wrap;margin-top:32px;font-size:14px;color:#9fb0c6}
+  .ticks span::before{content:"✓ ";color:var(--green2);font-weight:800}
+
+  /* chat mockup */
+  .phone{background:#0b141a;border-radius:28px;padding:14px;box-shadow:0 30px 80px rgba(0,0,0,.45);max-width:380px;margin-left:auto;border:1px solid rgba(255,255,255,.08)}
+  .phone .top{display:flex;align-items:center;gap:10px;padding:8px 8px 14px;border-bottom:1px solid rgba(255,255,255,.07)}
+  .av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#4ade80,#0ea5e9)}
+  .phone .top b{font-size:14px;display:block}
+  .phone .top small{color:#86efac;font-size:12px}
+  .msgs{padding:16px 4px 6px;display:grid;gap:10px;font-size:13.5px}
+  .m{max-width:82%;padding:9px 12px;border-radius:12px;line-height:1.45}
+  .m.in{background:#202c33;color:#e9edef;border-top-left-radius:4px}
+  .m.out{background:#005c4b;color:#e9edef;margin-left:auto;border-top-right-radius:4px}
+  .m.link{color:#53bdeb;text-decoration:underline}
+  .quote{background:#202c33;border-radius:12px;padding:12px;color:#e9edef;max-width:88%;border-top-left-radius:4px}
+  .quote .row{display:flex;justify-content:space-between;font-size:13px;padding:4px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+  .quote .row:last-child{border:0;font-weight:700;color:#86efac}
+
+  /* stats */
+  .stats{margin-top:-44px;position:relative}
+  .stats .grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(15,23,42,.08)}
+  .stat{padding:26px 24px;border-right:1px solid var(--line)}
+  .stat:last-child{border:0}
+  .stat b{font-size:30px;letter-spacing:-.03em;display:block}
+  .stat span{color:var(--muted);font-size:14px}
+  .fill{background:#fff7d6;outline:1px dashed #d4a300;border-radius:4px;padding:0 4px}
+
+  section.block{padding:96px 0}
+  .eyebrow{color:var(--green);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+  h2{font-size:clamp(28px,3.5vw,40px);letter-spacing:-.03em;line-height:1.15;margin:10px 0 14px}
+  .sub{color:var(--muted);font-size:17px;max-width:620px}
+  .center{text-align:center}.center .sub{margin:0 auto}
+
+  /* services */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+  .card{border:1px solid var(--line);border-radius:16px;padding:28px;background:#fff;transition:.2s}
+  .card:hover{box-shadow:0 16px 40px rgba(15,23,42,.08);transform:translateY(-3px)}
+  .ic{width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;margin-bottom:18px}
+  .ic svg{width:24px;height:24px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{margin:0 0 8px;font-size:18px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+
+  /* steps */
+  .gray{background:var(--bg)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px;counter-reset:s}
+  .step{background:#fff;border-radius:16px;padding:26px;border:1px solid var(--line);position:relative}
+  .step::before{counter-increment:s;content:counter(s);width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+  .step h3{margin:0 0 6px;font-size:17px}
+  .step p{margin:0;color:var(--muted);font-size:14.5px}
+
+  /* products */
+  .prods{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+  .prod{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}
+  .prod .img{aspect-ratio:4/5;background:linear-gradient(135deg,#eef2f7,#dfe6ee);display:grid;place-items:center;color:#94a3b8;font-size:13px;font-weight:600}
+  .prod .info{padding:14px 16px}
+  .prod .cat{font-size:12px;color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+  .prod .name{font-weight:700;font-size:15px;margin:2px 0 8px}
+  .prod a{font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--green2)}
+
+  /* why */
+  .why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .vs{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .vs .r{display:grid;grid-template-columns:1.4fr 1fr 1fr;border-bottom:1px solid var(--line);font-size:15px}
+  .vs .r:last-child{border:0}
+  .vs .r div{padding:14px 18px}
+  .vs .h{background:var(--navy);color:#fff;font-weight:700;font-size:14px}
+  .vs .ok{color:var(--green);font-weight:700}
+  .vs .no{color:#94a3b8}
+
+  /* form */
+  .formwrap{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;border-radius:24px;padding:56px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px}
+  .formwrap .sub{color:#b8c4d6}
+  form{background:#fff;color:var(--ink);border-radius:16px;padding:28px;display:grid;gap:14px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{font-weight:600;font-size:14px;display:grid;gap:6px}
+  input,textarea,select{font:inherit;font-size:15px;padding:12px 13px;border:1px solid #d5dae2;border-radius:10px;background:#fff;width:100%}
+  input:focus,textarea:focus,select:focus{outline:2px solid var(--green2);border-color:transparent}
+  textarea{min-height:96px;resize:vertical}
+  .consent{font-weight:400;font-size:13.5px;color:var(--muted);display:flex;gap:10px;align-items:flex-start}
+  .consent input{width:auto;margin-top:3px}
+  .note{font-size:12.5px;color:var(--muted);margin:0}
+  .wa{margin-top:28px;display:flex;align-items:center;gap:12px;color:#b8c4d6;font-size:15px}
+
+  /* faq */
+  details{border-bottom:1px solid var(--line);padding:20px 0}
+  summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+  summary::after{content:"+";color:var(--green);font-size:22px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin:10px 0 0}
+  .faq{max-width:760px;margin:40px auto 0}
+
+  footer{background:var(--navy);color:#8a9ab0;padding:36px 0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  footer a{color:#cbd5e1;text-decoration:none}
+
+  @media(max-width:900px){
+    .hero .wrap,.why,.formwrap{grid-template-columns:1fr}
+    .phone{margin:0 auto}
+    .stats .grid,.steps,.prods{grid-template-columns:repeat(2,1fr)}
+    .stat:nth-child(2){border-right:0}
+    .cards{grid-template-columns:1fr}
+    .links{display:none}
+    .formwrap{padding:28px}
+    .two{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body data-lang="en">
+
+<nav><div class="wrap">
+  <a class="logo" href="#"><i></i><span>Drop<b>Bridge</b></span></a>
+  <div class="links">
+    <a href="#services"><span class="en">Services</span><span class="tr">Hizmetler</span></a>
+    <a href="#how"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></a>
+    <a href="#products"><span class="en">Products</span><span class="tr">Ürünler</span></a>
+    <a href="#faq"><span class="en">FAQ</span><span class="tr">SSS</span></a>
+  </div>
+  <div class="right">
+    <div class="lang"><button id="b-en" class="on" onclick="setLang('en')">EN</button><button id="b-tr" onclick="setLang('tr')">TR</button></div>
+    <a class="btn sm" href="#quote"><span class="en">Get a quote</span><span class="tr">Teklif al</span></a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="pill"><span class="en">Replies on WhatsApp, usually same day</span><span class="tr">WhatsApp'tan, genelde aynı gün dönüş</span></div>
+    <h1><span class="en">Your private <em>dropshipping agent</em> in China</span><span class="tr">Çin'de size özel <em>dropshipping ajansı</em></span></h1>
+    <p class="lead"><span class="en">Sourcing, quality check, custom packing and worldwide shipping, handled by one real person who knows your store. Send your product links and compare our quote with your current agent.</span><span class="tr">Ürün bulma, kalite kontrol, özel paketleme ve dünyaya gönderim; mağazanızı tanıyan tek bir gerçek muhatapla. Ürün linklerinizi gönderin, teklifimizi mevcut ajansınızla karşılaştırın.</span></p>
+    <div class="cta">
+      <a class="btn" href="#quote"><span class="en">Get a free quote →</span><span class="tr">Ücretsiz teklif al →</span></a>
+      <a class="btn ghost" href="#how"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></a>
+    </div>
+    <div class="ticks">
+      <span><span class="en">No sign-up</span><span class="tr">Üyelik yok</span></span>
+      <span><span class="en">No monthly fee</span><span class="tr">Aylık ücret yok</span></span>
+      <span><span class="en">Shopify stores</span><span class="tr">Shopify mağazaları</span></span>
+    </div>
+  </div>
+
+  <div class="phone" aria-hidden="true">
+    <div class="top"><div class="av"></div><div><b>DropBridge Agent</b><small>online</small></div></div>
+    <div class="msgs">
+      <div class="m out"><span class="en">Hi! Can you quote these 2 products to the UK?</span><span class="tr">Merhaba! Bu 2 ürün için İngiltere'ye fiyat verir misiniz?</span></div>
+      <div class="m out link">yourstore.com/products/led-desk-lamp</div>
+      <div class="m in"><span class="en">Sure 😊 Checking with the factory, here is your quote:</span><span class="tr">Tabii 😊 Fabrikaya baktım, teklifiniz:</span></div>
+      <div class="quote">
+        <div class="row"><span><span class="en">Product cost</span><span class="tr">Ürün maliyeti</span></span><span>$ —</span></div>
+        <div class="row"><span><span class="en">Shipping to UK</span><span class="tr">İngiltere kargo</span></span><span>$ —</span></div>
+        <div class="row"><span><span class="en">Delivery</span><span class="tr">Teslimat</span></span><span>6–10 <span class="en">days</span><span class="tr">gün</span></span></div>
+        <div class="row"><span>Total</span><span><span class="en">per order</span><span class="tr">sipariş başı</span></span></div>
+      </div>
+      <div class="m out"><span class="en">Cheaper than my agent 🙌</span><span class="tr">Ajansımdan ucuz 🙌</span></div>
+    </div>
+  </div>
+</div></header>
+
+<div class="stats"><div class="wrap"><div class="grid">
+  <div class="stat"><b>18,500+</b><span><span class="en">packages shipped per month</span><span class="tr">aylık gönderilen paket</span></span></div>
+  <div class="stat"><b>$0</b><span><span class="en">monthly fee</span><span class="tr">aylık ücret</span></span></div>
+  <div class="stat"><b>6–10</b><span><span class="en">days avg. delivery</span><span class="tr">gün ortalama teslimat</span></span></div>
+  <div class="stat"><b>24h</b><span><span class="en">order processing</span><span class="tr">sipariş hazırlama</span></span></div>
+</div></div></div>
+
+<section class="block" id="services"><div class="wrap">
+  <div class="center">
+    <div class="eyebrow"><span class="en">Services</span><span class="tr">Hizmetler</span></div>
+    <h2><span class="en">Everything between the factory and your customer</span><span class="tr">Fabrika ile müşteriniz arasındaki her şey</span></h2>
+    <p class="sub"><span class="en">You focus on ads and your store. We handle the rest.</span><span class="tr">Siz reklama ve mağazanıza odaklanın. Gerisini biz hallederiz.</span></p>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3><span class="en">Product sourcing</span><span class="tr">Ürün bulma</span></h3><p><span class="en">Send any link from AliExpress, 1688 or a competitor. We find the factory and the best price.</span><span class="tr">AliExpress, 1688 ya da rakip sitesinden link gönderin. Fabrikayı ve en iyi fiyatı biz bulalım.</span></p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div><h3><span class="en">Quality check</span><span class="tr">Kalite kontrol</span></h3><p><span class="en">Every item is checked before packing, so fewer returns and complaints.</span><span class="tr">Her ürün paketlenmeden önce kontrol edilir; daha az iade, daha az şikayet.</span></p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg></div><h3><span class="en">Custom packing</span><span class="tr">Özel paketleme</span></h3><p><span class="en">On request: your logo bags and thank-you cards. No invoices or China branding in the parcel.</span><span class="tr">İsterseniz logolu poşet ve teşekkür kartı. Pakette fatura ya da Çin markası yok.</span></p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3><span class="en">Worldwide shipping</span><span class="tr">Dünyaya gönderim</span></h3><p><span class="en">Tracked shipping to Europe, UK, US and more, with tracking numbers sent to you.</span><span class="tr">Avrupa, İngiltere, ABD ve daha fazlasına takipli gönderim; takip numaraları size iletilir.</span></p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H5.2L4 17.2z"/><path d="M8 9h8M8 12h5"/></svg></div><h3><span class="en">Real person on WhatsApp</span><span class="tr">WhatsApp'ta gerçek muhatap</span></h3><p><span class="en">No ticket system. One agent who knows your products and answers fast.</span><span class="tr">Destek sistemi yok. Ürünlerinizi bilen ve hızlı dönen tek bir muhatap.</span></p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div><h3><span class="en">Fair after-sales</span><span class="tr">Adil satış sonrası</span></h3><p><span class="en">Wrong or damaged item? We resend or refund it. Problems are solved, not argued.</span><span class="tr">Yanlış ya da hasarlı ürün mü? Yeniden gönderir ya da iade ederiz. Sorun tartışılmaz, çözülür.</span></p></div>
+  </div>
+</div></section>
+
+<section class="block gray" id="how"><div class="wrap">
+  <div class="center">
+    <div class="eyebrow"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></div>
+    <h2><span class="en">Start in 4 simple steps</span><span class="tr">4 basit adımda başlayın</span></h2>
+  </div>
+  <div class="steps">
+    <div class="step"><h3><span class="en">Send links</span><span class="tr">Linkleri gönderin</span></h3><p><span class="en">Fill in the form with 1–5 products you sell.</span><span class="tr">Formu sattığınız 1–5 ürünle doldurun.</span></p></div>
+    <div class="step"><h3><span class="en">Get your quote</span><span class="tr">Teklifinizi alın</span></h3><p><span class="en">The agent sends product and shipping prices on WhatsApp.</span><span class="tr">Ajans ürün ve kargo fiyatlarını WhatsApp'tan gönderir.</span></p></div>
+    <div class="step"><h3><span class="en">Test an order</span><span class="tr">Deneme siparişi</span></h3><p><span class="en">Try a few orders and compare speed and quality.</span><span class="tr">Birkaç siparişle hız ve kaliteyi karşılaştırın.</span></p></div>
+    <div class="step"><h3><span class="en">Scale</span><span class="tr">Büyüyün</span></h3><p><span class="en">Once your products are set up, orders ship within 24 hours.</span><span class="tr">Ürünleriniz hazır olunca siparişler 24 saat içinde kargoda.</span></p></div>
+  </div>
+</div></section>
+
+<section class="block" id="products"><div class="wrap">
+  <div class="center">
+    <div class="eyebrow"><span class="en">Popular products</span><span class="tr">Popüler ürünler</span></div>
+    <h2><span class="en">What our stores are selling</span><span class="tr">Mağazalarımızın sattıkları</span></h2>
+    <p class="sub"><span class="en">A few products we ship every day. Ask for any of them, or send your own.</span><span class="tr">Her gün gönderdiğimiz birkaç ürün. Bunları sorun ya da kendi ürününüzü gönderin.</span></p>
+  </div>
+  <div class="prods">
+    <div class="prod"><div class="img">photo · Amy</div><div class="info"><div class="cat"><span class="en">Phone accessories</span><span class="tr">Telefon aksesuarı</span></div><div class="name">Phone case</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
+    <div class="prod"><div class="img">photo · Amy</div><div class="info"><div class="cat"><span class="en">Home &amp; kitchen</span><span class="tr">Ev &amp; mutfak</span></div><div class="name">LED desk lamp</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
+    <div class="prod"><div class="img">photo · Amy</div><div class="info"><div class="cat"><span class="en">Jewelry</span><span class="tr">Takı</span></div><div class="name">Stainless steel necklace</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
+    <div class="prod"><div class="img">photo · Amy</div><div class="info"><div class="cat"><span class="en">Beauty</span><span class="tr">Kozmetik</span></div><div class="name">Facial massager</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
+  </div>
+</div></section>
+
+<section class="block gray"><div class="wrap why">
+  <div>
+    <div class="eyebrow"><span class="en">Why a private agent</span><span class="tr">Neden özel ajans</span></div>
+    <h2><span class="en">Big platforms treat you like a ticket number</span><span class="tr">Büyük platformlar sizi bir destek numarası gibi görür</span></h2>
+    <p class="sub"><span class="en">A private agent works with fewer stores, so your orders and problems get real attention.</span><span class="tr">Özel ajans daha az mağazayla çalışır; siparişleriniz ve sorunlarınız gerçekten ilgilenilir.</span></p>
+  </div>
+  <div class="vs">
+    <div class="r h"><div></div><div>DropBridge</div><div><span class="en">Big platforms</span><span class="tr">Büyük platformlar</span></div></div>
+    <div class="r"><div><span class="en">Personal WhatsApp contact</span><span class="tr">Kişisel WhatsApp muhatabı</span></div><div class="ok">✓</div><div class="no">—</div></div>
+    <div class="r"><div><span class="en">Price negotiated per product</span><span class="tr">Ürün bazında pazarlık</span></div><div class="ok">✓</div><div class="no">—</div></div>
+    <div class="r"><div><span class="en">No monthly subscription</span><span class="tr">Aylık abonelik yok</span></div><div class="ok">✓</div><div class="no"><span class="en">often</span><span class="tr">çoğu zaman var</span></div></div>
+    <div class="r"><div><span class="en">Quality check on every item</span><span class="tr">Her üründe kalite kontrol</span></div><div class="ok">✓</div><div class="no"><span class="en">extra fee</span><span class="tr">ek ücretli</span></div></div>
+  </div>
+</div></section>
+
+<section class="block" id="quote"><div class="wrap"><div class="formwrap">
+  <div>
+    <div class="eyebrow" style="color:#4ade80"><span class="en">Free quote</span><span class="tr">Ücretsiz teklif</span></div>
+    <h2><span class="en">See how much you could save</span><span class="tr">Ne kadar tasarruf edeceğinizi görün</span></h2>
+    <p class="sub"><span class="en">Send your products and we will reply on WhatsApp with product cost, shipping and delivery time. No obligation.</span><span class="tr">Ürünlerinizi gönderin; ürün maliyeti, kargo ve teslim süresiyle WhatsApp'tan dönelim. Hiçbir zorunluluk yok.</span></p>
+  </div>
+  <form action="FORM_ENDPOINT" method="POST">
+    <div class="two">
+      <label><span class="en">Your name</span><span class="tr">Adınız</span><input name="name" required></label>
+      <label><span class="en">Store website</span><span class="tr">Mağaza siteniz</span><input name="store" placeholder="https://"></label>
+    </div>
+    <label><span class="en">Product links (1–5)</span><span class="tr">Ürün linkleri (1–5)</span><textarea name="products" required placeholder="https://..."></textarea></label>
+    <div class="two">
+      <label><span class="en">Orders per day</span><span class="tr">Günlük sipariş</span><select name="orders"><option>0–5</option><option>5–20</option><option>20–50</option><option>50+</option></select></label>
+      <label><span class="en">Countries you ship to</span><span class="tr">Gönderim ülkeleri</span><input name="countries" placeholder="UK, DE, US..."></label>
+    </div>
+    <label><span class="en">WhatsApp number (with country code)</span><span class="tr">WhatsApp numaranız (ülke koduyla)</span><input name="whatsapp" type="tel" required placeholder="+44 ..."></label>
+    <label class="consent"><input type="checkbox" required><span><span class="en">I agree that my details are shared with the sourcing agent so they can send me a quote. See the <a href="privacy.html">privacy note</a>.</span><span class="tr">Teklif alabilmem için bilgilerimin tedarik ajansıyla paylaşılmasını kabul ediyorum. <a href="privacy.html">Gizlilik notu</a>.</span></span></label>
+    <button class="btn" type="submit" style="justify-content:center"><span class="en">Send request →</span><span class="tr">Talebi gönder →</span></button>
+    <p class="note"><span class="en">Prices and shipping are provided by our partner agent. We only connect you.</span><span class="tr">Fiyat ve gönderim hizmetini iş ortağımız olan ajans sağlar. Biz yalnızca sizi buluşturuyoruz.</span></p>
+  </form>
+</div></div></section>
+
+<section class="block gray" id="faq" style="padding-top:80px"><div class="wrap">
+  <div class="center"><div class="eyebrow"><span class="en">FAQ</span><span class="tr">SSS</span></div><h2><span class="en">Questions</span><span class="tr">Sorular</span></h2></div>
+  <div class="faq">
+    <details><summary><span class="en">Is there a minimum order?</span><span class="tr">Minimum sipariş var mı?</span></summary><p><span class="en">No. You can start with single dropshipping orders.</span><span class="tr">Hayır. Tek tek dropshipping siparişleriyle başlayabilirsiniz.</span></p></details>
+    <details><summary><span class="en">Which countries do you ship to?</span><span class="tr">Hangi ülkelere gönderiyorsunuz?</span></summary><p><span class="en">Europe, UK, US and more. Tell us your countries in the form and we will quote each one.</span><span class="tr">Avrupa, İngiltere, ABD ve daha fazlası. Formda ülkelerinizi yazın, her biri için fiyat verelim.</span></p></details>
+    <details><summary><span class="en">How long does delivery take?</span><span class="tr">Teslimat ne kadar sürer?</span></summary><p><span class="en">Usually 6–10 days depending on the country. Your quote shows the exact time.</span><span class="tr">Ülkeye göre genelde 6–10 gün. Teklifinizde net süre yazar.</span></p></details>
+    <details><summary><span class="en">Do I need to pay to get a quote?</span><span class="tr">Teklif almak ücretli mi?</span></summary><p><span class="en">No. Quotes are free and there is no monthly fee.</span><span class="tr">Hayır. Teklif ücretsizdir, aylık ücret de yoktur.</span></p></details>
+    <details><summary><span class="en">Can you connect to my Shopify store?</span><span class="tr">Shopify mağazama bağlanabilir misiniz?</span></summary><p><span class="en">Yes, orders can be sent from your Shopify store and tracking numbers are added back.</span><span class="tr">Evet, siparişler Shopify mağazanızdan alınır ve takip numaraları geri eklenir.</span></p></details>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>© 2026 DropBridge</div>
+  <div><a href="privacy.html"><span class="en">Privacy</span><span class="tr">Gizlilik</span></a> · <span class="fill" style="color:#0f172a">CONTACT_EMAIL</span></div>
+</div></footer>
+
+<script>
+function setLang(l){document.body.dataset.lang=l;document.documentElement.lang=l;
+document.getElementById('b-en').classList.toggle('on',l==='en');document.getElementById('b-tr').classList.toggle('on',l==='tr');}
+if((navigator.language||'').toLowerCase().startsWith('tr'))setLang('tr');
+</script>
+</body>
+</html>
