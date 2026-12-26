@@ -351,6 +351,44 @@
   .bc:hover .bc-more span{transform:translateX(5px)}
   @media(max-width:900px){.bgrid{grid-template-columns:1fr 1fr}}
   @media(max-width:560px){.bgrid{grid-template-columns:1fr}}
+
+  /* ===== light theme unify (26.12) ===== */
+  .lang button.on{background:var(--green)}
+  /* why section -> light */
+  .whyd{background:linear-gradient(180deg,#f3fbf6 0%,#eef6fb 100%);color:var(--ink)}
+  .whyd::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;left:-260px;top:-300px;background:radial-gradient(circle,rgba(34,197,94,.14),transparent 65%)}
+  .whyd::after{content:"";position:absolute;width:700px;height:700px;border-radius:50%;right:-260px;bottom:-340px;background:radial-gradient(circle,rgba(14,165,233,.12),transparent 65%)}
+  .whyd .wrap{position:relative;z-index:1}
+  .whyd h2{color:var(--navy)} .whyd .sub{color:var(--muted)} .whyd .eyebrow{color:var(--green)}
+  .whyd .stats2 div{background:#fff;border:1px solid #e6edf3;box-shadow:0 10px 26px rgba(15,23,42,.06);transition:.3s}
+  .whyd .stats2 div:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(22,163,74,.14)}
+  .whyd .stats2 b{background:linear-gradient(90deg,var(--green),#0ea5e9);-webkit-background-clip:text;background-clip:text}
+  .whyd .stats2 span{color:var(--muted)}
+  .cmp{background:#fff;border:1px solid #e6edf3;box-shadow:0 30px 70px rgba(15,23,42,.10);backdrop-filter:none}
+  .cmp .r{border-bottom:1px solid #eef2f6;color:var(--ink)}
+  .cmp .r:not(.h):hover{background:#f8fbfd}
+  .cmp .h{color:#64748b;background:#f8fafc}
+  .cmp .h .us{color:#fff;background:linear-gradient(135deg,var(--green),#0ea5e9)}
+  .cmp .us{background:rgba(34,197,94,.07)}
+  .cmp .yes{background:var(--green);color:#fff}
+  .cmp .no{color:#94a3b8}
+  /* quote form -> light */
+  .formwrap{background:linear-gradient(135deg,#eafaf1 0%,#e8f4fc 100%);color:var(--ink);position:relative;overflow:hidden;border:1px solid #dcefe5;box-shadow:0 30px 70px rgba(15,23,42,.08)}
+  .formwrap::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;left:-140px;bottom:-200px;background:radial-gradient(circle,rgba(34,197,94,.22),transparent 65%)}
+  .formwrap::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;right:-120px;top:-180px;background:radial-gradient(circle,rgba(14,165,233,.18),transparent 65%)}
+  .formwrap>*{position:relative;z-index:1}
+  .formwrap h2{color:var(--navy)} .formwrap .sub{color:var(--muted)} .formwrap .eyebrow{color:var(--green)}
+  .formwrap form{box-shadow:0 24px 50px rgba(15,23,42,.10);border:1px solid #e6edf3}
+  .formwrap .wa{color:var(--muted)}
+  /* branding banner -> light */
+  .banner{background:linear-gradient(120deg,#e3f8ec 0%,#e2f1fb 100%);color:var(--ink);border:1px solid #d6ece0;position:relative;overflow:hidden}
+  .banner::after{content:"";position:absolute;right:-80px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(14,165,233,.18),transparent 65%)}
+  .banner>*{position:relative;z-index:1}
+  .banner h3{color:var(--navy)} .banner p{color:var(--muted)}
+  .banner .btn{box-shadow:0 10px 24px rgba(22,163,74,.25)}
+  /* footer -> light */
+  footer{background:#f3f8f6;color:var(--muted);border-top:1px solid #e3ece7}
+  footer a{color:var(--ink)}
 </style>
 </head>
 <body data-lang="en">
@@ -436,10 +474,10 @@
     <div class="eyebrow"><span class="en">More than shipping</span><span class="tr">Kargodan fazlası</span></div>
     <h2><span class="en">Grow from dropshipping to your own brand</span><span class="tr">Dropshipping'den kendi markanıza büyüyün</span></h2>
   </div>
-  <div class="brand-grid">
-    <div class="bcard"><div class="mock"><div class="m-photo"></div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Product photos</span><span class="tr">Ürün fotoğrafları</span></h3><p><span class="en">Clean product photos and short videos for your store and ads.</span><span class="tr">Mağazanız ve reklamlarınız için temiz ürün fotoğrafı ve kısa videolar.</span></p></div></div>
-    <div class="bcard"><div class="mock"><div class="m-oem"><i></i><i></i><i></i></div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Private label &amp; OEM</span><span class="tr">Private label ve OEM</span></h3><p><span class="en">Your own colors, materials and logo, produced directly at the factory.</span><span class="tr">Kendi renginiz, kumaşınız ve logonuzla doğrudan fabrikada üretim.</span></p></div></div>
-    <div class="bcard"><div class="mock"><div class="m-ware"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Stock &amp; bulk orders</span><span class="tr">Stok ve toplu sipariş</span></h3><p><span class="en">Keep winning products in stock for faster shipping and better unit cost.</span><span class="tr">Kazanan ürünleri stokta tutun; daha hızlı kargo, daha iyi birim maliyet.</span></p></div></div>
+  <div class="bgrid rv-group">
+    <article class="bc"><div class="bc-img"><img src="img/m-photo.jpg" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span></div><div class="bc-tx"><h3><span class="en">Product photos</span><span class="tr">Ürün fotoğrafları</span></h3><p><span class="en">Clean product photos and short videos for your store and ads.</span><span class="tr">Mağazanız ve reklamlarınız için temiz ürün fotoğrafı ve kısa videolar.</span></p></div></article>
+    <article class="bc"><div class="bc-img"><img src="img/m-oem.jpg" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span></div><div class="bc-tx"><h3><span class="en">Private label &amp; OEM</span><span class="tr">Private label ve OEM</span></h3><p><span class="en">Your own colors, materials and logo, produced directly at the factory.</span><span class="tr">Kendi renginiz, kumaşınız ve logonuzla doğrudan fabrikada üretim.</span></p></div></article>
+    <article class="bc"><div class="bc-img"><img src="img/m-stock.jpg" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span></div><div class="bc-tx"><h3><span class="en">Stock &amp; bulk orders</span><span class="tr">Stok ve toplu sipariş</span></h3><p><span class="en">Keep winning products in stock for faster shipping and better unit cost.</span><span class="tr">Kazanan ürünleri stokta tutun; daha hızlı kargo, daha iyi birim maliyet.</span></p></div></article>
   </div>
   <div class="strip">
     <div class="mini"><b><span class="en">Sample orders</span><span class="tr">Numune siparişi</span></b><span><span class="en">Check quality before you sell.</span><span class="tr">Satmadan önce kaliteyi görün.</span></span></div>
@@ -504,7 +542,7 @@
 
 <section class="block" id="quote"><div class="wrap"><div class="formwrap">
   <div>
-    <div class="eyebrow" style="color:#4ade80"><span class="en">Free quote</span><span class="tr">Ücretsiz teklif</span></div>
+    <div class="eyebrow"><span class="en">Free quote</span><span class="tr">Ücretsiz teklif</span></div>
     <h2><span class="en">See how much you could save</span><span class="tr">Ne kadar tasarruf edeceğinizi görün</span></h2>
     <p class="sub"><span class="en">Send your products and we will reply on WhatsApp with product cost, shipping and delivery time. No obligation.</span><span class="tr">Ürünlerinizi gönderin; ürün maliyeti, kargo ve teslim süresiyle WhatsApp'tan dönelim. Hiçbir zorunluluk yok.</span></p>
   </div>
