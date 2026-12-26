@@ -601,7 +601,7 @@
 <script>
 function setLang(l){document.body.dataset.lang=l;document.documentElement.lang=l;
 document.getElementById('b-en').classList.toggle('on',l==='en');document.getElementById('b-tr').classList.toggle('on',l==='tr');}
-if((navigator.language||'').toLowerCase().startsWith('tr'))setLang('tr');
+{const q=new URLSearchParams(location.search).get('lang');if(q==='tr'||q==='en')setLang(q);else if((navigator.language||'').toLowerCase().startsWith('tr'))setLang('tr');}
 
 document.getElementById('qf').addEventListener('submit',async function(ev){
   ev.preventDefault();
