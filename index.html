@@ -145,6 +145,12 @@
   .bcard{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff;transition:.2s}
   .bcard:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(15,23,42,.08)}
   .mock{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,#eef3f8,#e2e9f1);position:relative;overflow:hidden}
+  .mock.photo{height:230px;display:block;background:#eef2f7}
+  .mock.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .bcard:hover .mock.photo img{transform:scale(1.04)}
+  .prod .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .prod:hover .img img{transform:scale(1.04)}
+  .prod .img{overflow:hidden}
   .bcard .tx{padding:20px 22px}
   .bcard h3{margin:0 0 6px;font-size:17px}
   .bcard p{margin:0;color:var(--muted);font-size:14.5px}
@@ -188,6 +194,26 @@
   .banner p{margin:6px 0 0;color:#b8c4d6}
   @media(max-width:900px){.brand-grid,.strip{grid-template-columns:1fr 1fr}}
   @media(max-width:560px){.brand-grid,.strip{grid-template-columns:1fr}}
+
+  /* premium why */
+  .whyd{background:radial-gradient(800px 400px at 15% 0%,rgba(34,197,94,.18),transparent 60%),linear-gradient(180deg,#0b1622,#0d1b2a);color:#fff;position:relative;overflow:hidden}
+  .whyd .sub{color:#9fb0c6}
+  .whyd h2{color:#fff}
+  .whyd .eyebrow{color:#4ade80}
+  .whyd .stats2{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+  .whyd .stats2 div{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:16px}
+  .whyd .stats2 b{display:block;font-size:24px;letter-spacing:-.02em;background:linear-gradient(90deg,#4ade80,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .whyd .stats2 span{font-size:13px;color:#9fb0c6}
+  .cmp{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:20px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.35);backdrop-filter:blur(6px)}
+  .cmp .r{display:grid;grid-template-columns:1.5fr 1fr 1fr;align-items:center;border-bottom:1px solid rgba(255,255,255,.07);font-size:15px}
+  .cmp .r:last-child{border:0}
+  .cmp .r div{padding:16px 20px}
+  .cmp .h{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a9bb0}
+  .cmp .h .us{color:#4ade80}
+  .cmp .us{background:rgba(34,197,94,.08);height:100%;display:flex;align-items:center}
+  .cmp .yes{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(34,197,94,.18);color:#4ade80;font-weight:800;font-size:14px}
+  .cmp .no{color:#64748b;font-size:14px}
+  @media(max-width:900px){.whyd .stats2{grid-template-columns:1fr 1fr 1fr}}
 
   @media(max-width:900px){
     .hero .wrap,.why,.formwrap{grid-template-columns:1fr}
@@ -282,12 +308,12 @@
     <p class="sub"><span class="en">Customers remember the unboxing. Add your logo to the parcel and turn one-time buyers into repeat customers.</span><span class="tr">Müşteri paketi açtığı anı hatırlar. Logonuzu pakete ekleyin, tek seferlik alıcıyı tekrar gelen müşteriye çevirin.</span></p>
   </div>
   <div class="brand-grid">
-    <div class="bcard"><div class="mock"><div class="m-card">Thank <b>you!</b></div><div class="m-card2">yourbrand.com</div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Thank-you cards</span><span class="tr">Teşekkür kartları</span></h3><p><span class="en">Printed cards with your logo, a discount code or a QR to your store in every order.</span><span class="tr">Her siparişte logonuz, indirim kodunuz ya da mağazanıza QR kodlu baskılı kart.</span></p></div></div>
-    <div class="bcard"><div class="mock"><div class="m-sticker">YOUR<br>LOGO</div><div class="m-sticker2">★</div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Custom stickers</span><span class="tr">Özel çıkartmalar</span></h3><p><span class="en">Logo stickers to seal bags and boxes. Small detail, big brand feeling.</span><span class="tr">Poşet ve kutuları kapatan logolu çıkartmalar. Küçük detay, büyük marka hissi.</span></p></div></div>
-    <div class="bcard"><div class="mock"><div class="m-box">YOUR BRAND</div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Custom boxes</span><span class="tr">Özel kutular</span></h3><p><span class="en">Branded boxes for jewelry, accessories and gifts that look premium on arrival.</span><span class="tr">Takı, aksesuar ve hediyelikler için elinize premium ulaşan markalı kutular.</span></p></div></div>
-    <div class="bcard"><div class="mock"><div class="m-bag">YOUR BRAND</div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Branded poly mailers</span><span class="tr">Logolu kargo poşetleri</span></h3><p><span class="en">Shipping bags printed with your logo. Perfect for clothing and soft goods.</span><span class="tr">Logonuz basılı kargo poşetleri. Giyim ve tekstil ürünleri için ideal.</span></p></div></div>
-    <div class="bcard"><div class="mock"><div class="m-hang">YOUR BRAND</div><div class="m-hang2"></div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Hang tags</span><span class="tr">Askılı marka etiketleri</span></h3><p><span class="en">Your own tags attached to each item instead of the factory tag.</span><span class="tr">Fabrika etiketi yerine her ürüne sizin etiketiniz takılır.</span></p></div></div>
-    <div class="bcard"><div class="mock"><div class="m-label"><span>YOUR BRAND</span></div></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Neck &amp; care labels</span><span class="tr">Ürün içi etiketler</span></h3><p><span class="en">Sewn-in labels with your brand name for a true private label product.</span><span class="tr">Marka adınızın dikili olduğu iç etiketlerle gerçek private label ürün.</span></p></div></div>
+    <div class="bcard"><div class="mock photo"><img src="img/b-card.jpg" alt="Branded thank-you card in an order box" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Thank-you cards</span><span class="tr">Teşekkür kartları</span></h3><p><span class="en">Printed cards with your logo, a discount code or a QR to your store in every order.</span><span class="tr">Her siparişte logonuz, indirim kodunuz ya da mağazanıza QR kodlu baskılı kart.</span></p></div></div>
+    <div class="bcard"><div class="mock photo"><img src="img/b-sticker.jpg" alt="Logo stickers sealing tissue paper" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Custom stickers</span><span class="tr">Özel çıkartmalar</span></h3><p><span class="en">Logo stickers to seal bags and boxes. Small detail, big brand feeling.</span><span class="tr">Poşet ve kutuları kapatan logolu çıkartmalar. Küçük detay, büyük marka hissi.</span></p></div></div>
+    <div class="bcard"><div class="mock photo"><img src="img/b-box.jpg" alt="Branded jewelry gift box" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Custom boxes</span><span class="tr">Özel kutular</span></h3><p><span class="en">Branded boxes for jewelry, accessories and gifts that look premium on arrival.</span><span class="tr">Takı, aksesuar ve hediyelikler için elinize premium ulaşan markalı kutular.</span></p></div></div>
+    <div class="bcard"><div class="mock photo"><img style="object-position:50% 40%" src="img/b-mailer.jpg" alt="Logo printed poly mailers" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Branded poly mailers</span><span class="tr">Logolu kargo poşetleri</span></h3><p><span class="en">Shipping bags printed with your logo. Perfect for clothing and soft goods.</span><span class="tr">Logonuz basılı kargo poşetleri. Giyim ve tekstil ürünleri için ideal.</span></p></div></div>
+    <div class="bcard"><div class="mock photo"><img style="object-position:50% 65%" src="img/b-hangtag.jpg" alt="Brand hang tag on a coat" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Hang tags</span><span class="tr">Askılı marka etiketleri</span></h3><p><span class="en">Your own tags attached to each item instead of the factory tag.</span><span class="tr">Fabrika etiketi yerine her ürüne sizin etiketiniz takılır.</span></p></div></div>
+    <div class="bcard"><div class="mock photo"><img src="img/b-label.jpg" alt="Woven neck label in a t-shirt" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Neck &amp; care labels</span><span class="tr">Ürün içi etiketler</span></h3><p><span class="en">Sewn-in labels with your brand name for a true private label product.</span><span class="tr">Marka adınızın dikili olduğu iç etiketlerle gerçek private label ürün.</span></p></div></div>
   </div>
   <div class="banner">
     <div><h3><span class="en">Ready to build your brand?</span><span class="tr">Markanızı oluşturmaya hazır mısınız?</span></h3><p><span class="en">Tell us what you need in the form. We will send options and prices.</span><span class="tr">Neye ihtiyacınız olduğunu formda yazın, seçenekleri ve fiyatları gönderelim.</span></p></div>
@@ -339,25 +365,32 @@
     <p class="sub"><span class="en">A few products we ship every day. Ask for any of them, or send your own.</span><span class="tr">Her gün gönderdiğimiz birkaç ürün. Bunları sorun ya da kendi ürününüzü gönderin.</span></p>
   </div>
   <div class="prods">
-    <div class="prod"><div class="img">photo · Amy</div><div class="info"><div class="cat"><span class="en">Phone accessories</span><span class="tr">Telefon aksesuarı</span></div><div class="name">Phone case</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
-    <div class="prod"><div class="img">photo · Amy</div><div class="info"><div class="cat"><span class="en">Home &amp; kitchen</span><span class="tr">Ev &amp; mutfak</span></div><div class="name">LED desk lamp</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
-    <div class="prod"><div class="img">photo · Amy</div><div class="info"><div class="cat"><span class="en">Jewelry</span><span class="tr">Takı</span></div><div class="name">Stainless steel necklace</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
-    <div class="prod"><div class="img">photo · Amy</div><div class="info"><div class="cat"><span class="en">Beauty</span><span class="tr">Kozmetik</span></div><div class="name">Facial massager</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
+    <div class="prod"><div class="img"><img src="img/p-case.jpg" alt="Phone case" loading="lazy"></div><div class="info"><div class="cat"><span class="en">Phone accessories</span><span class="tr">Telefon aksesuarı</span></div><div class="name">Phone case</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
+    <div class="prod"><div class="img"><img src="img/p-lamp.jpg" alt="LED desk lamp" loading="lazy"></div><div class="info"><div class="cat"><span class="en">Home &amp; kitchen</span><span class="tr">Ev &amp; mutfak</span></div><div class="name">LED desk lamp</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
+    <div class="prod"><div class="img"><img src="img/p-necklace.jpg" alt="Stainless steel necklace" loading="lazy"></div><div class="info"><div class="cat"><span class="en">Jewelry</span><span class="tr">Takı</span></div><div class="name">Stainless steel necklace</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
+    <div class="prod"><div class="img"><img src="img/p-massager.jpg" alt="Facial massager" loading="lazy"></div><div class="info"><div class="cat"><span class="en">Beauty</span><span class="tr">Kozmetik</span></div><div class="name">Facial massager</div><a href="#quote"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span></a></div></div>
   </div>
 </div></section>
 
-<section class="block"><div class="wrap why">
+<section class="block whyd"><div class="wrap why">
   <div>
     <div class="eyebrow"><span class="en">Why a private agent</span><span class="tr">Neden özel ajans</span></div>
     <h2><span class="en">Big platforms treat you like a ticket number</span><span class="tr">Büyük platformlar sizi bir destek numarası gibi görür</span></h2>
-    <p class="sub"><span class="en">A private agent works with fewer stores, so your orders and problems get real attention.</span><span class="tr">Özel ajans daha az mağazayla çalışır; siparişleriniz ve sorunlarınız gerçekten ilgilenilir.</span></p>
+    <p class="sub"><span class="en">A private agent works with fewer stores, so your orders and problems get real attention. One person who knows your products, your margins and your customers.</span><span class="tr">Özel ajans daha az mağazayla çalışır; siparişleriniz ve sorunlarınız gerçekten ilgilenilir. Ürünlerinizi, kâr marjınızı ve müşterinizi bilen tek bir muhatap.</span></p>
+    <div class="stats2">
+      <div><b>18,500+</b><span><span class="en">packages / month</span><span class="tr">paket / ay</span></span></div>
+      <div><b>6–10</b><span><span class="en">days delivery</span><span class="tr">gün teslimat</span></span></div>
+      <div><b>24h</b><span><span class="en">processing</span><span class="tr">hazırlama</span></span></div>
+    </div>
   </div>
-  <div class="vs">
-    <div class="r h"><div></div><div>DropBridge</div><div><span class="en">Big platforms</span><span class="tr">Büyük platformlar</span></div></div>
-    <div class="r"><div><span class="en">Personal WhatsApp contact</span><span class="tr">Kişisel WhatsApp muhatabı</span></div><div class="ok">✓</div><div class="no">—</div></div>
-    <div class="r"><div><span class="en">Price negotiated per product</span><span class="tr">Ürün bazında pazarlık</span></div><div class="ok">✓</div><div class="no">—</div></div>
-    <div class="r"><div><span class="en">No monthly subscription</span><span class="tr">Aylık abonelik yok</span></div><div class="ok">✓</div><div class="no"><span class="en">often</span><span class="tr">çoğu zaman var</span></div></div>
-    <div class="r"><div><span class="en">Quality check on every item</span><span class="tr">Her üründe kalite kontrol</span></div><div class="ok">✓</div><div class="no"><span class="en">extra fee</span><span class="tr">ek ücretli</span></div></div>
+  <div class="cmp">
+    <div class="r h"><div></div><div class="us">DropBridge</div><div><span class="en">Big platforms</span><span class="tr">Büyük platformlar</span></div></div>
+    <div class="r"><div><span class="en">Personal WhatsApp contact</span><span class="tr">Kişisel WhatsApp muhatabı</span></div><div class="us"><span class="yes">✓</span></div><div class="no">—</div></div>
+    <div class="r"><div><span class="en">Price negotiated per product</span><span class="tr">Ürün bazında pazarlık</span></div><div class="us"><span class="yes">✓</span></div><div class="no">—</div></div>
+    <div class="r"><div><span class="en">No monthly subscription</span><span class="tr">Aylık abonelik yok</span></div><div class="us"><span class="yes">✓</span></div><div class="no"><span class="en">Often paid</span><span class="tr">Çoğu zaman ücretli</span></div></div>
+    <div class="r"><div><span class="en">Quality check on every item</span><span class="tr">Her üründe kalite kontrol</span></div><div class="us"><span class="yes">✓</span></div><div class="no"><span class="en">Extra fee</span><span class="tr">Ek ücret</span></div></div>
+    <div class="r"><div><span class="en">Custom branding &amp; packaging</span><span class="tr">Özel markalama ve paketleme</span></div><div class="us"><span class="yes">✓</span></div><div class="no"><span class="en">Limited</span><span class="tr">Sınırlı</span></div></div>
+    <div class="r"><div><span class="en">Problems solved by a real person</span><span class="tr">Sorunu gerçek bir kişi çözer</span></div><div class="us"><span class="yes">✓</span></div><div class="no"><span class="en">Ticket queue</span><span class="tr">Destek kuyruğu</span></div></div>
   </div>
 </div></section>
 
