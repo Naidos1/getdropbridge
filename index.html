@@ -367,7 +367,8 @@
     <h2><span class="en">See how much you could save</span><span class="tr">Ne kadar tasarruf edeceğinizi görün</span></h2>
     <p class="sub"><span class="en">Send your products and we will reply on WhatsApp with product cost, shipping and delivery time. No obligation.</span><span class="tr">Ürünlerinizi gönderin; ürün maliyeti, kargo ve teslim süresiyle WhatsApp'tan dönelim. Hiçbir zorunluluk yok.</span></p>
   </div>
-  <form action="FORM_ENDPOINT" method="POST">
+  <form id="qf" action="https://script.google.com/macros/s/AKfycby-8JJfr1FOy-D8J5yW_DJTrAJSGApglLAqX_hqGA0qPnInJd9Bb__U4S_6DzbRyWtl/exec" method="POST">
+    <input type="text" name="website_hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
     <div class="two">
       <label><span class="en">Your name</span><span class="tr">Adınız</span><input name="name" required></label>
       <label><span class="en">Store website</span><span class="tr">Mağaza siteniz</span><input name="store" placeholder="https://"></label>
@@ -379,7 +380,8 @@
     </div>
     <label><span class="en">WhatsApp number (with country code)</span><span class="tr">WhatsApp numaranız (ülke koduyla)</span><input name="whatsapp" type="tel" required placeholder="+44 ..."></label>
     <label class="consent"><input type="checkbox" required><span><span class="en">I agree that my details are shared with the sourcing agent so they can send me a quote. See the <a href="privacy.html">privacy note</a>.</span><span class="tr">Teklif alabilmem için bilgilerimin tedarik ajansıyla paylaşılmasını kabul ediyorum. <a href="privacy.html">Gizlilik notu</a>.</span></span></label>
-    <button class="btn" type="submit" style="justify-content:center"><span class="en">Send request →</span><span class="tr">Talebi gönder →</span></button>
+    <button class="btn" id="qbtn" type="submit" style="justify-content:center"><span class="en">Send request →</span><span class="tr">Talebi gönder →</span></button>
+    <div id="qok" style="display:none;background:var(--soft);color:#14532d;border-radius:10px;padding:14px;font-weight:600"><span class="en">Thank you! We received your request and will reply on WhatsApp soon.</span><span class="tr">Teşekkürler! Talebinizi aldık, kısa süre içinde WhatsApp'tan döneceğiz.</span></div>
     <p class="note"><span class="en">Prices and shipping are provided by our partner agent. We only connect you.</span><span class="tr">Fiyat ve gönderim hizmetini iş ortağımız olan ajans sağlar. Biz yalnızca sizi buluşturuyoruz.</span></p>
   </form>
 </div></div></section>
@@ -404,6 +406,18 @@
 function setLang(l){document.body.dataset.lang=l;document.documentElement.lang=l;
 document.getElementById('b-en').classList.toggle('on',l==='en');document.getElementById('b-tr').classList.toggle('on',l==='tr');}
 if((navigator.language||'').toLowerCase().startsWith('tr'))setLang('tr');
+
+document.getElementById('qf').addEventListener('submit',async function(ev){
+  ev.preventDefault();
+  const f=ev.target,b=document.getElementById('qbtn');
+  b.disabled=true;b.style.opacity=.6;
+  try{
+    await fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});
+    f.querySelectorAll('input:not([type=checkbox]),textarea').forEach(i=>i.value='');
+    document.getElementById('qok').style.display='block';
+    b.style.display='none';
+  }catch(e){b.disabled=false;b.style.opacity=1;alert('Error, please try again / Hata, lütfen tekrar deneyin');}
+});
 </script>
 </body>
 </html>
