@@ -389,6 +389,23 @@
   /* footer -> light */
   footer{background:#f3f8f6;color:var(--muted);border-top:1px solid #e3ece7}
   footer a{color:var(--ink)}
+  /* ===== CTA buttons ===== */
+  .btn.cta{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(135deg,#16a34a 0%,#0ea5e9 100%);background-size:160% 160%;color:#fff;font-weight:800;letter-spacing:-.01em;border-radius:14px;box-shadow:0 12px 30px rgba(22,163,74,.35),0 2px 0 rgba(255,255,255,.25) inset;transition:transform .2s,box-shadow .25s,background-position .4s}
+  .btn.cta:hover{background-position:100% 100%;transform:translateY(-3px) scale(1.02);box-shadow:0 20px 44px rgba(14,165,233,.40)}
+  .btn.cta::before{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite;z-index:-1}
+  @keyframes shine{0%{left:-75%}55%,100%{left:130%}}
+  .btn.cta .arr{font-style:normal;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.22);margin-left:4px;transition:transform .25s}
+  .btn.cta:hover .arr{transform:translateX(4px)}
+  .btn.cta.xl{font-size:19px;padding:20px 34px}
+  .btn.cta.xl .arr{width:32px;height:32px}
+  .btn.cta.lg{font-size:17px;padding:17px 28px}
+  .btn.cta.sm{font-size:15px;padding:11px 18px;border-radius:12px}
+  .btn.cta.sm .arr{width:22px;height:22px;font-size:13px}
+  .hero .btn.cta.xl{animation:glow 2.6s ease-in-out infinite}
+  @keyframes glow{0%,100%{box-shadow:0 12px 30px rgba(22,163,74,.35),0 0 0 0 rgba(34,197,94,.45)}50%{box-shadow:0 12px 30px rgba(22,163,74,.35),0 0 0 12px rgba(34,197,94,0)}}
+  .hero .btn.ghost{font-size:17px;padding:19px 26px;border-radius:14px}
+  .cta-note{margin:16px 0 0;font-size:14px;color:#64748b;font-weight:500}
+  @media(max-width:560px){.btn.cta.xl{font-size:17px;padding:17px 24px;width:100%;justify-content:center}}
 </style>
 </head>
 <body data-lang="en">
@@ -404,7 +421,7 @@
   </div>
   <div class="right">
     <div class="lang"><button id="b-en" class="on" onclick="setLang('en')">EN</button><button id="b-tr" onclick="setLang('tr')">TR</button></div>
-    <a class="btn sm" href="#quote"><span class="en">Get a quote</span><span class="tr">Teklif al</span></a>
+    <a class="btn cta sm" href="#quote"><span class="en">Get free quote</span><span class="tr">Ücretsiz teklif al</span><i class="arr">→</i></a>
   </div>
 </div></nav>
 
@@ -419,9 +436,10 @@
       <li><span class="en">One real person on WhatsApp, no ticket queue</span><span class="tr">WhatsApp'ta tek gerçek muhatap, destek kuyruğu yok</span></li>
     </ul>
     <div class="cta">
-      <a class="btn" href="#quote"><span class="en">Get a free quote →</span><span class="tr">Ücretsiz teklif al →</span></a>
+      <a class="btn cta xl" href="#quote"><span class="en">Get my free quote</span><span class="tr">Ücretsiz teklifimi al</span><i class="arr">→</i></a>
       <a class="btn ghost" href="#how"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></a>
     </div>
+    <p class="cta-note"><span class="en">✓ Free &amp; no obligation &nbsp;·&nbsp; ✓ No sign-up &nbsp;·&nbsp; ✓ Reply on WhatsApp</span><span class="tr">✓ Ücretsiz, zorunluluk yok &nbsp;·&nbsp; ✓ Üyelik yok &nbsp;·&nbsp; ✓ WhatsApp'tan dönüş</span></p>
   </div>
   <div class="art" aria-hidden="true">
     <div class="glow"></div>
@@ -465,7 +483,7 @@
   <div class="bgrid rv-group"><article class="bc"><div class="bc-img"><img src="img/b-card.jpg?v=4" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><span class="bc-no">01</span></div><div class="bc-tx"><h3><span class="en">Thank-you <em>cards</em></span><span class="tr">Teşekkür <em>kartları</em></span></h3><p><span class="en">Printed cards with your logo, a discount code or a QR to your store in every order.</span><span class="tr">Her siparişte logonuz, indirim kodunuz ya da mağazanıza QR kodlu baskılı kart.</span></p><a href="#quote" class="bc-more"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span> <span>→</span></a></div></article><article class="bc"><div class="bc-img"><img src="img/b-sticker.jpg?v=4" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><span class="bc-no">02</span></div><div class="bc-tx"><h3><span class="en">Custom <em>stickers</em></span><span class="tr">Özel <em>çıkartmalar</em></span></h3><p><span class="en">Logo stickers to seal bags and boxes. Small detail, big brand feeling.</span><span class="tr">Poşet ve kutuları kapatan logolu çıkartmalar. Küçük detay, büyük marka hissi.</span></p><a href="#quote" class="bc-more"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span> <span>→</span></a></div></article><article class="bc"><div class="bc-img"><img src="img/b-box.jpg?v=4" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><span class="bc-no">03</span></div><div class="bc-tx"><h3><span class="en">Custom <em>boxes</em></span><span class="tr">Ürüne özel <em>kutular</em></span></h3><p><span class="en">Branded boxes for jewelry, accessories and gifts that look premium on arrival.</span><span class="tr">Takı, aksesuar ve hediyelikler için elinize premium ulaşan markalı kutular.</span></p><a href="#quote" class="bc-more"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span> <span>→</span></a></div></article><article class="bc"><div class="bc-img"><img src="img/b-mailer.jpg?v=4" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><span class="bc-no">04</span></div><div class="bc-tx"><h3><span class="en">Branded poly <em>mailers</em></span><span class="tr">Markalı <em>poşetler</em></span></h3><p><span class="en">Shipping bags printed with your logo. Perfect for clothing and soft goods.</span><span class="tr">Logonuz basılı kargo poşetleri. Giyim ve tekstil ürünleri için ideal.</span></p><a href="#quote" class="bc-more"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span> <span>→</span></a></div></article><article class="bc"><div class="bc-img"><img src="img/b-hangtag.jpg?v=4" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><span class="bc-no">05</span></div><div class="bc-tx"><h3><span class="en">Brand <em>hang tags</em></span><span class="tr">Marka <em>etiketleri</em></span></h3><p><span class="en">Your own tags attached to each item instead of the factory tag.</span><span class="tr">Fabrika etiketi yerine her ürüne sizin etiketiniz takılır.</span></p><a href="#quote" class="bc-more"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span> <span>→</span></a></div></article><article class="bc"><div class="bc-img"><img src="img/b-label.jpg?v=4" alt="" loading="lazy"><span class="bc-tag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><span class="bc-no">06</span></div><div class="bc-tx"><h3><span class="en">Neck &amp; care <em>labels</em></span><span class="tr">Ürün içi <em>etiketler</em></span></h3><p><span class="en">Sewn-in labels with your brand name for a true private label product.</span><span class="tr">Marka adınızın dikili olduğu iç etiketlerle gerçek private label ürün.</span></p><a href="#quote" class="bc-more"><span class="en">Ask for price</span><span class="tr">Fiyat sor</span> <span>→</span></a></div></article></div>
   <div class="banner rv">
     <div><h3><span class="en">Ready to build your brand?</span><span class="tr">Markanızı oluşturmaya hazır mısınız?</span></h3><p><span class="en">Tell us what you need in the form. We will send options and prices.</span><span class="tr">Neye ihtiyacınız olduğunu formda yazın, seçenekleri ve fiyatları gönderelim.</span></p></div>
-    <a class="btn" href="#quote"><span class="en">Ask about branding →</span><span class="tr">Markalaşmayı sor →</span></a>
+    <a class="btn cta lg" href="#quote"><span class="en">Get branding prices</span><span class="tr">Markalama fiyatı al</span><i class="arr">→</i></a>
   </div>
 </div></section>
 
@@ -559,7 +577,7 @@
     </div>
     <label><span class="en">WhatsApp number (with country code)</span><span class="tr">WhatsApp numaranız (ülke koduyla)</span><input name="whatsapp" type="tel" required placeholder="+44 ..."></label>
     <label class="consent"><input type="checkbox" required><span><span class="en">I agree that my details are shared with the sourcing agent so they can send me a quote. See the <a href="privacy.html">privacy note</a>.</span><span class="tr">Teklif alabilmem için bilgilerimin tedarik ajansıyla paylaşılmasını kabul ediyorum. <a href="privacy.html">Gizlilik notu</a>.</span></span></label>
-    <button class="btn" id="qbtn" type="submit" style="justify-content:center"><span class="en">Send request →</span><span class="tr">Talebi gönder →</span></button>
+    <button class="btn cta xl" id="qbtn" type="submit" style="justify-content:center;width:100%"><span class="en">Get my free quote</span><span class="tr">Ücretsiz teklifimi al</span><i class="arr">→</i></button>
     <div id="qok" style="display:none;background:var(--soft);color:#14532d;border-radius:10px;padding:14px;font-weight:600"><span class="en">Thank you! We received your request and will reply on WhatsApp soon.</span><span class="tr">Teşekkürler! Talebinizi aldık, kısa süre içinde WhatsApp'tan döneceğiz.</span></div>
     <p class="note"><span class="en">Prices and shipping are provided by our partner agent. We only connect you.</span><span class="tr">Fiyat ve gönderim hizmetini iş ortağımız olan ajans sağlar. Biz yalnızca sizi buluşturuyoruz.</span></p>
   </form>
