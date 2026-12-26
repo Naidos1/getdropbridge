@@ -228,6 +228,107 @@
     .formwrap{padding:28px}
     .two{grid-template-columns:1fr}
   }
+
+  /* ===== redesign 26.12 ===== */
+  em.hlt{font-style:normal;background:linear-gradient(90deg,var(--green),#0ea5e9);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero{background:linear-gradient(180deg,#f3fbf6 0%,#eef6fb 100%);color:var(--ink);padding:72px 0 120px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;right:-300px;top:-380px;background:radial-gradient(circle,rgba(14,165,233,.12),transparent 65%)}
+  .hero::after{content:"";position:absolute;width:700px;height:700px;border-radius:50%;left:-320px;bottom:-420px;background:radial-gradient(circle,rgba(34,197,94,.14),transparent 65%)}
+  .hero .wrap{position:relative;z-index:1;grid-template-columns:1fr 1fr}
+  .hero .pill{background:#fff;color:var(--green);border-color:rgba(22,163,74,.25);box-shadow:0 6px 18px rgba(22,163,74,.08)}
+  .hero h1{color:var(--navy);font-size:clamp(38px,5vw,62px)}
+  .hero h1 em{background:linear-gradient(90deg,var(--green),#0ea5e9);-webkit-background-clip:text;background-clip:text}
+  .hl{list-style:none;padding:0;margin:0 0 34px;display:grid;gap:12px}
+  .hl li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;color:#334155;font-weight:500}
+  .hl li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:2px}
+  .hero .btn.ghost{color:var(--navy);border-color:#cbd5e1;background:#fff}
+  .hero .btn.ghost:hover{background:#f1f5f9}
+  .hero .btn{box-shadow:0 10px 24px rgba(22,163,74,.25)}
+  .art{position:relative;display:grid;place-items:center}
+  .art img{width:112%;max-width:600px;position:relative;filter:drop-shadow(0 30px 40px rgba(15,23,42,.08));transition:transform .2s ease-out;will-change:transform}
+  .art .glow{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,rgba(34,197,94,.22),rgba(14,165,233,.12) 50%,transparent 70%);filter:blur(10px);animation:pulse 6s ease-in-out infinite}
+  .fb{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border:1px solid #e2e8f0;border-radius:14px;padding:10px 14px;box-shadow:0 18px 40px rgba(15,23,42,.12);font-size:13px;animation:float 5s ease-in-out infinite}
+  .fb b{display:block;font-size:13.5px;color:var(--navy)} .fb small{color:var(--muted);font-size:12px}
+  .fb .dot{width:32px;height:32px;border-radius:10px;background:#ecfeff;display:grid;place-items:center;font-size:15px}
+  .fb .dot.ok{background:var(--green);color:#fff;font-weight:800}
+  .f1{left:-4%;top:14%}.f2{right:-2%;top:46%;animation-delay:-1.6s}.f3{left:4%;bottom:6%;animation-delay:-3.2s}
+  .shapes i{position:absolute;z-index:0;display:block}
+  .shapes .s1{left:4%;top:22%;width:46px;height:46px;background:repeating-linear-gradient(135deg,#f472b6 0 3px,transparent 3px 9px);opacity:.55;animation:drift 9s ease-in-out infinite}
+  .shapes .s2{left:46%;bottom:12%;width:18px;height:18px;border:3px solid #ec4899;border-radius:50%;opacity:.6;animation:float 6s ease-in-out infinite}
+  .shapes .s3{right:6%;top:18%;width:18px;height:18px;opacity:.7;animation:spin 12s linear infinite;background:linear-gradient(var(--green),var(--green)) center/100% 4px no-repeat,linear-gradient(var(--green),var(--green)) center/4px 100% no-repeat}
+  .shapes .s4{right:10%;bottom:16%;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-top:16px solid #ef4444;opacity:.7;animation:drift 7s ease-in-out infinite}
+  .shapes .s5{left:38%;top:12%;width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-bottom:14px solid #0ea5e9;opacity:.5;animation:spin 14s linear infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  @keyframes drift{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(10px,-14px) rotate(12deg)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.06);opacity:.6}}
+  /* stats */
+  .stats{margin-top:-60px;z-index:2}
+  .stats .grid{border-radius:18px;box-shadow:0 24px 60px rgba(15,23,42,.10)}
+  .stat{display:flex;gap:16px;align-items:center;padding:28px 26px}
+  .si{flex:none;width:58px;height:58px;border-radius:14px;background:#f1f5f9;display:grid;place-items:center;box-shadow:inset 0 0 0 1px #e2e8f0;transition:.3s}
+  .si svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .stat:hover .si{background:var(--green)} .stat:hover .si svg{stroke:#fff}
+  .stat b{font-size:32px;color:var(--navy);line-height:1.1}.stat b span{font-size:inherit;color:inherit}
+  /* services hover fill (GSR style) */
+  .card{position:relative;overflow:hidden;isolation:isolate;padding:34px 30px;border-radius:18px;box-shadow:0 8px 30px rgba(15,23,42,.05);border-color:#eef1f5}
+  .card::after{content:"";position:absolute;left:0;top:0;width:100%;height:0;background:linear-gradient(160deg,var(--green),#0e7490);z-index:-1;transition:height .45s cubic-bezier(.7,0,.2,1)}
+  .card:hover::after{height:100%}
+  .card h3,.card p,.ic,.ic svg{transition:color .35s,background .35s,stroke .35s}
+  .card:hover h3{color:#fff}.card:hover p{color:rgba(255,255,255,.85)}
+  .card:hover .ic{background:rgba(255,255,255,.18)}.card:hover .ic svg{stroke:#fff}
+  .card:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(22,163,74,.25)}
+  .ic{width:60px;height:60px;border-radius:16px}.ic svg{width:30px;height:30px;stroke-width:1.7}
+  .card h3{font-size:19px}
+  /* branding list + showcase */
+  .bwrap{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;margin-top:52px;align-items:stretch}
+  .blist{display:grid;gap:14px}
+  .bi{display:flex;gap:18px;align-items:center;text-align:left;width:100%;background:#fff;border:1px solid #e5e8ee;border-radius:16px;padding:18px 22px;cursor:pointer;font:inherit;color:inherit;transition:.25s;position:relative}
+  .bi .no{flex:none;width:46px;height:46px;border-radius:50%;border:1.5px solid #dbe2ea;display:grid;place-items:center;font-weight:700;color:var(--muted);transition:.25s}
+  .bi b{display:block;font-size:17px;color:var(--navy)}
+  .bi small{display:block;color:var(--muted);font-size:14px;line-height:1.5;margin-top:2px}
+  .bi:hover,.bi.on{border-color:var(--green);box-shadow:0 14px 34px rgba(22,163,74,.12);transform:translateX(4px)}
+  .bi.on .no,.bi:hover .no{background:var(--green);border-color:var(--green);color:#fff}
+  .bshow{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 70px rgba(15,23,42,.15);min-height:420px;background:#e9eef3}
+  .bshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s ease,transform 6s ease}
+  .bshow:hover img{transform:scale(1.05)}
+  .bshow img.fade{opacity:0}
+  .btag{position:absolute;left:18px;top:18px;background:rgba(255,255,255,.92);color:var(--green);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+  /* how: process */
+  .howd{background:linear-gradient(180deg,#f2f6ff,#f6f9fc)}
+  .psteps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:64px}
+  .plines{position:absolute;left:0;right:0;top:-6px;width:100%;height:60px;z-index:0}
+  .plines path{fill:none;stroke:var(--green);stroke-width:2;stroke-dasharray:6 7;opacity:.6;animation:dash 20s linear infinite}
+  @keyframes dash{to{stroke-dashoffset:-260}}
+  .pstep{position:relative;z-index:1;padding-top:34px}
+  .pnum{position:absolute;top:0;left:50%;transform:translateX(-50%);width:68px;height:68px;border-radius:50%;background:linear-gradient(135deg,var(--green),#0ea5e9);color:#fff;font-weight:800;font-size:24px;display:grid;place-items:center;z-index:2;box-shadow:0 0 0 10px rgba(34,197,94,.15)}
+  .pnum::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid rgba(34,197,94,.35);animation:ring 2.4s ease-out infinite}
+  @keyframes ring{0%{transform:scale(1);opacity:1}100%{transform:scale(1.35);opacity:0}}
+  .pcard{background:#fff;border-radius:18px;padding:58px 24px 30px;text-align:center;box-shadow:0 12px 36px rgba(15,23,42,.06);height:100%;transition:.3s;border:1px solid transparent}
+  .pstep:hover .pcard{transform:translateY(-6px);border-color:rgba(22,163,74,.3);box-shadow:0 24px 50px rgba(15,23,42,.1)}
+  .pic{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--soft);margin-bottom:14px}
+  .pic svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .pcard h3{margin:0 0 8px;font-size:18px;color:var(--navy)} .pcard p{margin:0;color:var(--muted);font-size:14.5px}
+  /* ship */
+  .ship{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;margin-top:72px;text-align:left}
+  .globe img{width:100%;max-width:460px;display:block;margin:auto;transition:transform .2s ease-out}
+  .gh{font-size:22px;margin:0;color:var(--navy)}
+  .ship .countries,.ship .plats{justify-content:flex-start}
+  .countries>span{transition:.2s}.countries>span:hover{border-color:var(--green);transform:translateY(-2px)}
+  /* reveal */
+  .rv,.rv-group>*{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .rv.in,.rv-group.in>*{opacity:1;transform:none}
+  .rv-group.in>*:nth-child(2){transition-delay:.1s}.rv-group.in>*:nth-child(3){transition-delay:.2s}.rv-group.in>*:nth-child(4){transition-delay:.3s}.rv-group.in>*:nth-child(5){transition-delay:.4s}.rv-group.in>*:nth-child(6){transition-delay:.5s}
+  .rv-group.in>.plines{transition-delay:0s}
+  @media (prefers-reduced-motion:reduce){.rv,.rv-group>*{opacity:1;transform:none}*{animation:none!important}}
+  @media(max-width:900px){
+    .hero .wrap,.bwrap,.ship{grid-template-columns:1fr}
+    .fb{display:none}
+    .psteps{grid-template-columns:1fr 1fr;row-gap:44px}.plines{display:none}
+    .bshow{min-height:300px}
+    .stat{padding:20px}
+  }
+  @media(max-width:560px){.psteps{grid-template-columns:1fr}.stats .grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}}
 </style>
 </head>
 <body data-lang="en">
@@ -247,44 +348,35 @@
   </div>
 </div></nav>
 
-<header class="hero"><div class="wrap">
-  <div>
-    <div class="pill"><span class="en">Replies on WhatsApp, usually same day</span><span class="tr">WhatsApp'tan, genelde aynı gün dönüş</span></div>
+<header class="hero"><div class="shapes" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i></div><div class="wrap">
+  <div class="rv">
+    <div class="pill"><span class="en">18,500+ parcels shipped every month</span><span class="tr">Her ay 18.500+ paket gönderiliyor</span></div>
     <h1><span class="en">Your private <em>dropshipping agent</em> in China</span><span class="tr">Çin'de size özel <em>dropshipping ajansı</em></span></h1>
-    <p class="lead"><span class="en">Sourcing, quality check, custom packing and worldwide shipping, handled by one real person who knows your store. Send your product links and compare our quote with your current agent.</span><span class="tr">Ürün bulma, kalite kontrol, özel paketleme ve dünyaya gönderim; mağazanızı tanıyan tek bir gerçek muhatapla. Ürün linklerinizi gönderin, teklifimizi mevcut ajansınızla karşılaştırın.</span></p>
+    <ul class="hl">
+      <li><span class="en">24h processing, fast tracked shipping, no MOQ</span><span class="tr">24 saatte hazırlama, hızlı takipli kargo, minimum sipariş yok</span></li>
+      <li><span class="en">Custom branding &amp; packaging on request</span><span class="tr">İsteğe bağlı özel markalama ve paketleme</span></li>
+      <li><span class="en">Quality check on every item before it ships</span><span class="tr">Her ürün kargodan önce kalite kontrolden geçer</span></li>
+      <li><span class="en">One real person on WhatsApp, no ticket queue</span><span class="tr">WhatsApp'ta tek gerçek muhatap, destek kuyruğu yok</span></li>
+    </ul>
     <div class="cta">
       <a class="btn" href="#quote"><span class="en">Get a free quote →</span><span class="tr">Ücretsiz teklif al →</span></a>
       <a class="btn ghost" href="#how"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></a>
     </div>
-    <div class="ticks">
-      <span><span class="en">No sign-up</span><span class="tr">Üyelik yok</span></span>
-      <span><span class="en">No monthly fee</span><span class="tr">Aylık ücret yok</span></span>
-      <span><span class="en">Shopify stores</span><span class="tr">Shopify mağazaları</span></span>
-    </div>
   </div>
-
-  <div class="phone" aria-hidden="true">
-    <div class="top"><div class="av"></div><div><b>DropBridge Agent</b><small>online</small></div></div>
-    <div class="msgs">
-      <div class="m out"><span class="en">Hi! Can you quote these 2 products to the UK?</span><span class="tr">Merhaba! Bu 2 ürün için İngiltere'ye fiyat verir misiniz?</span></div>
-      <div class="m out link">yourstore.com/products/led-desk-lamp</div>
-      <div class="m in"><span class="en">Sure 😊 Checking with the factory, here is your quote:</span><span class="tr">Tabii 😊 Fabrikaya baktım, teklifiniz:</span></div>
-      <div class="quote">
-        <div class="row"><span><span class="en">Product cost</span><span class="tr">Ürün maliyeti</span></span><span>$ —</span></div>
-        <div class="row"><span><span class="en">Shipping to UK</span><span class="tr">İngiltere kargo</span></span><span>$ —</span></div>
-        <div class="row"><span><span class="en">Delivery</span><span class="tr">Teslimat</span></span><span>6–10 <span class="en">days</span><span class="tr">gün</span></span></div>
-        <div class="row"><span>Total</span><span><span class="en">per order</span><span class="tr">sipariş başı</span></span></div>
-      </div>
-      <div class="m out"><span class="en">Cheaper than my agent 🙌</span><span class="tr">Ajansımdan ucuz 🙌</span></div>
-    </div>
+  <div class="art" aria-hidden="true">
+    <div class="glow"></div>
+    <img class="tilt" src="img/hero.webp" alt="">
+    <div class="fb f1"><span class="dot ok">✓</span><div><b><span class="en">Order #1042 shipped</span><span class="tr">Sipariş #1042 kargoda</span></b><small><span class="en">Tracking sent to store</span><span class="tr">Takip mağazaya iletildi</span></small></div></div>
+    <div class="fb f2"><span class="dot">🚚</span><div><b>6–10 <span class="en">days</span><span class="tr">gün</span></b><small><span class="en">to UK &amp; Europe</span><span class="tr">İngiltere ve Avrupa'ya</span></small></div></div>
+    <div class="fb f3"><span class="dot">💬</span><div><b><span class="en">Quote ready</span><span class="tr">Teklif hazır</span></b><small><span class="en">via WhatsApp</span><span class="tr">WhatsApp'tan</span></small></div></div>
   </div>
 </div></header>
 
-<div class="stats"><div class="wrap"><div class="grid">
-  <div class="stat"><b>18,500+</b><span><span class="en">packages shipped per month</span><span class="tr">aylık gönderilen paket</span></span></div>
-  <div class="stat"><b>$0</b><span><span class="en">monthly fee</span><span class="tr">aylık ücret</span></span></div>
-  <div class="stat"><b>6–10</b><span><span class="en">days avg. delivery</span><span class="tr">gün ortalama teslimat</span></span></div>
-  <div class="stat"><b>24h</b><span><span class="en">order processing</span><span class="tr">sipariş hazırlama</span></span></div>
+<div class="stats"><div class="wrap"><div class="grid rv">
+  <div class="stat"><span class="si"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></span><div><b><span class="cnt" data-to="18500">0</span>+</b><span><span class="en">packages / month</span><span class="tr">paket / ay</span></span></div></div>
+  <div class="stat"><span class="si"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b><span class="cnt" data-to="24">0</span>h</b><span><span class="en">order processing</span><span class="tr">sipariş hazırlama</span></span></div></div>
+  <div class="stat"><span class="si"><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><div><b>6–<span class="cnt" data-to="10">0</span></b><span><span class="en">days avg. delivery</span><span class="tr">gün ort. teslimat</span></span></div></div>
+  <div class="stat"><span class="si"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><div><b>$<span class="cnt" data-to="0">0</span></b><span><span class="en">monthly fee</span><span class="tr">aylık ücret</span></span></div></div>
 </div></div></div>
 
 <section class="block" id="services"><div class="wrap">
@@ -293,7 +385,7 @@
     <h2><span class="en">Everything between the factory and your customer</span><span class="tr">Fabrika ile müşteriniz arasındaki her şey</span></h2>
     <p class="sub"><span class="en">You focus on ads and your store. We handle the rest.</span><span class="tr">Siz reklama ve mağazanıza odaklanın. Gerisini biz hallederiz.</span></p>
   </div>
-  <div class="cards">
+  <div class="cards rv-group">
     <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3><span class="en">Product sourcing</span><span class="tr">Ürün bulma</span></h3><p><span class="en">Send any link from AliExpress, 1688 or a competitor. We find the factory and the best price.</span><span class="tr">AliExpress, 1688 ya da rakip sitesinden link gönderin. Fabrikayı ve en iyi fiyatı biz bulalım.</span></p></div>
     <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div><h3><span class="en">Quality check</span><span class="tr">Kalite kontrol</span></h3><p><span class="en">Every item is checked before packing, so fewer returns and complaints.</span><span class="tr">Her ürün paketlenmeden önce kontrol edilir; daha az iade, daha az şikayet.</span></p></div>
     <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg></div><h3><span class="en">Custom packing</span><span class="tr">Özel paketleme</span></h3><p><span class="en">On request: your logo bags and thank-you cards. No invoices or China branding in the parcel.</span><span class="tr">İsterseniz logolu poşet ve teşekkür kartı. Pakette fatura ya da Çin markası yok.</span></p></div>
@@ -305,20 +397,16 @@
 
 
 <section class="block gray" id="branding"><div class="wrap">
-  <div class="center">
+  <div class="center rv">
     <div class="eyebrow"><span class="en">Branding</span><span class="tr">Markalaşma</span></div>
-    <h2><span class="en">Make every parcel look like your brand</span><span class="tr">Her paket sizin markanız gibi görünsün</span></h2>
+    <h2><span class="en">Make every parcel look like <em class='hlt'>your brand</em></span><span class="tr">Her paket <em class='hlt'>sizin markanız</em> gibi görünsün</span></h2>
     <p class="sub"><span class="en">Customers remember the unboxing. Add your logo to the parcel and turn one-time buyers into repeat customers.</span><span class="tr">Müşteri paketi açtığı anı hatırlar. Logonuzu pakete ekleyin, tek seferlik alıcıyı tekrar gelen müşteriye çevirin.</span></p>
   </div>
-  <div class="brand-grid">
-    <div class="bcard"><div class="mock photo"><img src="img/b-card.jpg" alt="Branded thank-you card in an order box" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Thank-you cards</span><span class="tr">Teşekkür kartları</span></h3><p><span class="en">Printed cards with your logo, a discount code or a QR to your store in every order.</span><span class="tr">Her siparişte logonuz, indirim kodunuz ya da mağazanıza QR kodlu baskılı kart.</span></p></div></div>
-    <div class="bcard"><div class="mock photo"><img src="img/b-sticker.jpg" alt="Logo stickers sealing tissue paper" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Custom stickers</span><span class="tr">Özel çıkartmalar</span></h3><p><span class="en">Logo stickers to seal bags and boxes. Small detail, big brand feeling.</span><span class="tr">Poşet ve kutuları kapatan logolu çıkartmalar. Küçük detay, büyük marka hissi.</span></p></div></div>
-    <div class="bcard"><div class="mock photo"><img src="img/b-box.jpg" alt="Branded jewelry gift box" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Custom boxes</span><span class="tr">Özel kutular</span></h3><p><span class="en">Branded boxes for jewelry, accessories and gifts that look premium on arrival.</span><span class="tr">Takı, aksesuar ve hediyelikler için elinize premium ulaşan markalı kutular.</span></p></div></div>
-    <div class="bcard"><div class="mock photo"><img style="object-position:50% 40%" src="img/b-mailer.jpg" alt="Logo printed poly mailers" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Branded poly mailers</span><span class="tr">Logolu kargo poşetleri</span></h3><p><span class="en">Shipping bags printed with your logo. Perfect for clothing and soft goods.</span><span class="tr">Logonuz basılı kargo poşetleri. Giyim ve tekstil ürünleri için ideal.</span></p></div></div>
-    <div class="bcard"><div class="mock photo"><img style="object-position:50% 65%" src="img/b-hangtag.jpg" alt="Brand hang tag on a coat" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Hang tags</span><span class="tr">Askılı marka etiketleri</span></h3><p><span class="en">Your own tags attached to each item instead of the factory tag.</span><span class="tr">Fabrika etiketi yerine her ürüne sizin etiketiniz takılır.</span></p></div></div>
-    <div class="bcard"><div class="mock photo"><img src="img/b-label.jpg" alt="Woven neck label in a t-shirt" loading="lazy"></div><div class="tx"><span class="tag-on"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span><h3><span class="en">Neck &amp; care labels</span><span class="tr">Ürün içi etiketler</span></h3><p><span class="en">Sewn-in labels with your brand name for a true private label product.</span><span class="tr">Marka adınızın dikili olduğu iç etiketlerle gerçek private label ürün.</span></p></div></div>
+  <div class="bwrap">
+    <div class="blist rv"><button class="bi on" data-img="img/b-card.jpg" type="button"><span class="no">01</span><span class="bt"><b><span class="en">Thank-you cards</span><span class="tr">Teşekkür kartları</span></b><small><span class="en">Printed cards with your logo, a discount code or a QR to your store in every order.</span><span class="tr">Her siparişte logonuz, indirim kodunuz ya da mağazanıza QR kodlu baskılı kart.</span></small></span></button><button class="bi" data-img="img/b-mailer.jpg" type="button"><span class="no">02</span><span class="bt"><b><span class="en">Branded poly mailers</span><span class="tr">Logolu kargo poşetleri</span></b><small><span class="en">Shipping bags printed with your logo. Perfect for clothing and soft goods.</span><span class="tr">Logonuz basılı kargo poşetleri. Giyim ve tekstil için ideal.</span></small></span></button><button class="bi" data-img="img/b-box.jpg" type="button"><span class="no">03</span><span class="bt"><b><span class="en">Custom boxes</span><span class="tr">Özel kutular</span></b><small><span class="en">Branded boxes for jewelry, accessories and gifts that look premium on arrival.</span><span class="tr">Takı, aksesuar ve hediyelikler için premium görünen markalı kutular.</span></small></span></button><button class="bi" data-img="img/b-sticker.jpg" type="button"><span class="no">04</span><span class="bt"><b><span class="en">Custom stickers</span><span class="tr">Özel çıkartmalar</span></b><small><span class="en">Logo stickers to seal bags and boxes. Small detail, big brand feeling.</span><span class="tr">Poşet ve kutuları kapatan logolu çıkartmalar. Küçük detay, büyük marka hissi.</span></small></span></button><button class="bi" data-img="img/b-hangtag.jpg" type="button"><span class="no">05</span><span class="bt"><b><span class="en">Hang tags</span><span class="tr">Askılı etiketler</span></b><small><span class="en">Your own tags attached to each item instead of the factory tag.</span><span class="tr">Fabrika etiketi yerine her ürüne sizin etiketiniz.</span></small></span></button><button class="bi" data-img="img/b-label.jpg" type="button"><span class="no">06</span><span class="bt"><b><span class="en">Neck &amp; care labels</span><span class="tr">Ürün içi etiketler</span></b><small><span class="en">Sewn-in labels with your brand name for a true private label product.</span><span class="tr">Marka adınızın dikili olduğu iç etiketlerle gerçek private label ürün.</span></small></span></button></div>
+    <div class="bshow rv"><img id="bimg" src="img/b-card.jpg" alt="Branding example"><span class="btag"><span class="en">On request</span><span class="tr">İsteğe bağlı</span></span></div>
   </div>
-  <div class="banner">
+  <div class="banner rv">
     <div><h3><span class="en">Ready to build your brand?</span><span class="tr">Markanızı oluşturmaya hazır mısınız?</span></h3><p><span class="en">Tell us what you need in the form. We will send options and prices.</span><span class="tr">Neye ihtiyacınız olduğunu formda yazın, seçenekleri ve fiyatları gönderelim.</span></p></div>
     <a class="btn" href="#quote"><span class="en">Ask about branding →</span><span class="tr">Markalaşmayı sor →</span></a>
   </div>
@@ -340,24 +428,22 @@
     <div class="mini"><b><span class="en">Order bundling</span><span class="tr">Sipariş birleştirme</span></b><span><span class="en">Multiple items in one parcel.</span><span class="tr">Birden fazla ürün tek pakette.</span></span></div>
     <div class="mini"><b><span class="en">Tracking sync</span><span class="tr">Takip senkronu</span></b><span><span class="en">Tracking numbers added to your store.</span><span class="tr">Takip numaraları mağazanıza eklenir.</span></span></div>
   </div>
-  <div class="center" style="margin-top:56px">
-    <h3 style="font-size:20px;margin:0"><span class="en">Where we ship</span><span class="tr">Gönderim yaptığımız yerler</span></h3>
+  <div class="ship rv"><div class="globe"><img class="tilt" src="img/globe.webp" alt="" aria-hidden="true"></div><div>
+    <h3 class="gh"><span class="en">Where we ship</span><span class="tr">Gönderim yaptığımız yerler</span></h3>
     <div class="countries"><span>🇬🇧 United Kingdom</span><span>🇩🇪 Germany</span><span>🇫🇷 France</span><span>🇳🇱 Netherlands</span><span>🇮🇹 Italy</span><span>🇪🇸 Spain</span><span>🇸🇪 Sweden</span><span>🇺🇸 USA</span><span>🇨🇦 Canada</span><span>🇦🇺 Australia</span><span>🇹🇷 Türkiye</span><span>+ <span class="en">more</span><span class="tr">daha fazlası</span></span></div>
-    <h3 style="font-size:20px;margin:40px 0 0"><span class="en">Works with</span><span class="tr">Uyumlu platformlar</span></h3>
+    <h3 class="gh" style="margin-top:34px"><span class="en">Works with</span><span class="tr">Uyumlu platformlar</span></h3>
     <div class="plats"><span><svg fill="#95BF47" aria-hidden="true" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"/></svg>Shopify</span><span><svg fill="#96588A" aria-hidden="true" style="width:44px;height:44px;margin:-9px 0" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M.754 9.58a.754.754 0 00-.754.758v2.525c0 .42.339.758.758.758h3.135l1.431.799-.326-.799h2.373a.757.757 0 00.758-.758v-2.525a.757.757 0 00-.758-.758H.754zm2.709.445h.03c.065.001.124.023.179.067a.26.26 0 01.103.19.29.29 0 01-.033.16c-.13.239-.236.64-.322 1.199-.083.541-.114.965-.094 1.267a.392.392 0 01-.039.219.213.213 0 01-.176.12c-.086.006-.177-.034-.263-.124-.31-.316-.555-.788-.735-1.416-.216.425-.375.744-.478.957-.196.376-.363.568-.502.578-.09.007-.166-.069-.233-.228-.17-.436-.352-1.277-.548-2.524a.297.297 0 01.054-.222c.047-.064.116-.095.21-.102.169-.013.265.065.288.238.103.695.217 1.284.336 1.766l.727-1.387c.066-.126.15-.192.25-.199.146-.01.237.083.273.28.083.441.188.817.315 1.136.086-.844.233-1.453.44-1.828a.255.255 0 01.218-.147zm1.293.36c.056 0 .116.006.18.02.232.05.411.177.53.386.107.18.161.395.161.654 0 .343-.087.654-.26.94-.2.332-.459.5-.781.5a.88.88 0 01-.18-.022.763.763 0 01-.531-.384 1.287 1.287 0 01-.158-.659c0-.342.085-.655.258-.937.202-.333.462-.498.78-.498zm2.084 0c.056 0 .116.006.18.02.236.05.411.177.53.386.107.18.16.395.16.654 0 .343-.086.654-.259.94-.2.332-.459.5-.781.5a.88.88 0 01-.18-.022.763.763 0 01-.531-.384 1.287 1.287 0 01-.16-.659c0-.342.087-.655.26-.937.202-.333.462-.498.78-.498zm4.437.047c-.305 0-.546.102-.718.304-.173.203-.256.49-.256.856 0 .395.086.697.256.906.17.21.418.316.744.316.315 0 .559-.107.728-.316.17-.21.256-.504.256-.883s-.087-.673-.26-.879c-.176-.202-.424-.304-.75-.304zm-1.466.002a1.13 1.13 0 00-.84.326c-.223.22-.332.499-.332.838 0 .362.108.658.328.88.22.223.505.336.861.336.103 0 .22-.016.346-.052v-.54c-.117.034-.216.051-.303.051a.545.545 0 01-.422-.177c-.106-.12-.16-.278-.16-.48 0-.19.053-.348.156-.468a.498.498 0 01.397-.181c.103 0 .212.015.332.049v-.537a1.394 1.394 0 00-.363-.045zm12.414 0a1.135 1.135 0 00-.84.326c-.223.22-.332.499-.332.838 0 .362.108.658.328.88.22.223.506.336.861.336.103 0 .22-.016.346-.052v-.54c-.116.034-.216.051-.303.051a.545.545 0 01-.422-.177c-.106-.12-.16-.278-.16-.48 0-.19.053-.348.156-.468a.498.498 0 01.397-.181c.103 0 .212.015.332.049v-.537a1.394 1.394 0 00-.363-.045zm-9.598.06l-.29 2.264h.579l.156-1.559.395 1.559h.412l.379-1.555.164 1.555h.603l-.304-2.264h-.791l-.12.508c-.03.13-.06.264-.087.4l-.067.352a29.97 29.97 0 00-.258-1.26h-.771zm2.768 0l-.29 2.264h.579l.156-1.559.396 1.559h.412l.375-1.555.165 1.555h.603l-.305-2.264h-.789l-.119.508c-.03.13-.06.264-.086.4l-.066.352c-.063-.352-.15-.771-.26-1.26h-.771zm3.988 0v2.264h.611v-1.031h.012l.494 1.03h.645l-.489-1.019a.61.61 0 00.37-.552.598.598 0 00-.25-.506c-.167-.123-.394-.186-.68-.186h-.713zm3.377 0v2.264H24v-.483h-.63v-.414h.54v-.468h-.54v-.416h.626v-.483H22.76zm-4.793.004v2.264h1.24v-.483h-.627v-.416h.541v-.468h-.54v-.415h.622v-.482h-1.236zm2.025.432c.146.003.25.025.313.072.063.046.091.12.091.227 0 .156-.135.236-.404.24v-.54zm-15.22.011c-.104 0-.205.069-.301.211a1.078 1.078 0 00-.2.639c0 .096.02.2.06.303.049.13.117.198.196.215.083.016.173-.02.27-.106.123-.11.205-.273.252-.492.016-.077.023-.16.023-.246 0-.097-.02-.2-.06-.303-.05-.13-.116-.198-.196-.215a.246.246 0 00-.045-.006zm2.083 0c-.103 0-.204.069-.3.211a1.078 1.078 0 00-.2.639c0 .096.02.2.06.303.049.13.117.198.196.215.083.016.173-.02.27-.106.123-.11.205-.273.252-.492.013-.077.023-.16.023-.246 0-.097-.02-.2-.06-.303-.05-.13-.116-.198-.196-.215a.246.246 0 00-.045-.006zm4.428.006c.233 0 .354.218.354.66-.004.273-.038.46-.098.553a.293.293 0 01-.262.139.266.266 0 01-.242-.139c-.056-.093-.084-.28-.084-.562 0-.436.11-.65.332-.65Z"/></svg>WooCommerce</span><span><svg fill="#000000" aria-hidden="true" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok Shop</span><span><svg viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span class="en">Manual orders</span><span class="tr">Manuel sipariş</span></span></div>
-  </div>
+  </div></div></div>
 </div></section>
 
-<section class="block" id="how"><div class="wrap">
-  <div class="center">
-    <div class="eyebrow"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></div>
-    <h2><span class="en">Start in 4 simple steps</span><span class="tr">4 basit adımda başlayın</span></h2>
+<section class="block howd" id="how"><div class="wrap">
+  <div class="center rv">
+    <div class="eyebrow"><span class="en">Work process</span><span class="tr">Çalışma süreci</span></div>
+    <h2><span class="en">Start in <em class='hlt'>4 simple steps</em></span><span class="tr"><em class='hlt'>4 basit adımda</em> başlayın</span></h2>
   </div>
-  <div class="steps">
-    <div class="step"><h3><span class="en">Send links</span><span class="tr">Linkleri gönderin</span></h3><p><span class="en">Fill in the form with 1–5 products you sell.</span><span class="tr">Formu sattığınız 1–5 ürünle doldurun.</span></p></div>
-    <div class="step"><h3><span class="en">Get your quote</span><span class="tr">Teklifinizi alın</span></h3><p><span class="en">The agent sends product and shipping prices on WhatsApp.</span><span class="tr">Ajans ürün ve kargo fiyatlarını WhatsApp'tan gönderir.</span></p></div>
-    <div class="step"><h3><span class="en">Test an order</span><span class="tr">Deneme siparişi</span></h3><p><span class="en">Try a few orders and compare speed and quality.</span><span class="tr">Birkaç siparişle hız ve kaliteyi karşılaştırın.</span></p></div>
-    <div class="step"><h3><span class="en">Scale</span><span class="tr">Büyüyün</span></h3><p><span class="en">Once your products are set up, orders ship within 24 hours.</span><span class="tr">Ürünleriniz hazır olunca siparişler 24 saat içinde kargoda.</span></p></div>
+  <div class="psteps rv-group">
+    <svg class="plines" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M150 40 Q250 0 350 40 M400 40 Q500 0 600 40 M650 40 Q750 0 850 40"/></svg>
+    <div class="pstep"><div class="pnum">01</div><div class="pcard"><span class="pic"><svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></span><h3><span class="en">Send links</span><span class="tr">Linkleri gönderin</span></h3><p><span class="en">Fill in the form with 1–5 products you sell.</span><span class="tr">Formu sattığınız 1–5 ürünle doldurun.</span></p></div></div><div class="pstep"><div class="pnum">02</div><div class="pcard"><span class="pic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H5.2L4 17.2z"/><path d="M8 9h8M8 12h5"/></svg></span><h3><span class="en">Get your quote</span><span class="tr">Teklifinizi alın</span></h3><p><span class="en">The agent sends product and shipping prices on WhatsApp.</span><span class="tr">Ajans ürün ve kargo fiyatlarını WhatsApp'tan gönderir.</span></p></div></div><div class="pstep"><div class="pnum">03</div><div class="pcard"><span class="pic"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg></span><h3><span class="en">Test an order</span><span class="tr">Deneme siparişi</span></h3><p><span class="en">Try a few orders and compare speed and quality.</span><span class="tr">Birkaç siparişle hız ve kaliteyi karşılaştırın.</span></p></div></div><div class="pstep"><div class="pnum">04</div><div class="pcard"><span class="pic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><h3><span class="en">Scale</span><span class="tr">Büyüyün</span></h3><p><span class="en">Once your products are set up, orders ship within 24 hours.</span><span class="tr">Ürünleriniz hazır olunca siparişler 24 saat içinde kargoda.</span></p></div></div>
   </div>
 </div></section>
 
@@ -454,6 +540,21 @@ document.getElementById('qf').addEventListener('submit',async function(ev){
     b.style.display='none';
   }catch(e){b.disabled=false;b.style.opacity=1;alert('Error, please try again / Hata, lütfen tekrar deneyin');}
 });
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('.cnt').forEach(countUp)}}),{threshold:.15});
+document.querySelectorAll('.rv,.rv-group').forEach(el=>io.observe(el));
+// counters
+function countUp(el){const to=+el.dataset.to;if(!to){el.textContent='0';return}const d=1600,t0=performance.now();
+(function f(t){const p=Math.min((t-t0)/d,1),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString('en-US');if(p<1)requestAnimationFrame(f)})(t0)}
+// tilt
+document.querySelectorAll('.tilt').forEach(img=>{const box=img.parentElement;
+box.addEventListener('mousemove',e=>{const r=box.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;img.style.transform=`perspective(900px) rotateY(${x*10}deg) rotateX(${-y*10}deg) scale(1.02)`});
+box.addEventListener('mouseleave',()=>img.style.transform='')});
+// branding showcase
+const bimg=document.getElementById('bimg');
+document.querySelectorAll('.bi').forEach(b=>{const go=()=>{if(b.classList.contains('on'))return;document.querySelectorAll('.bi').forEach(x=>x.classList.remove('on'));b.classList.add('on');bimg.classList.add('fade');setTimeout(()=>{bimg.src=b.dataset.img;bimg.onload=()=>bimg.classList.remove('fade')},200)};b.addEventListener('mouseenter',go);b.addEventListener('click',go)});
+document.querySelectorAll('.bi').forEach(b=>{const i=new Image();i.src=b.dataset.img});
 </script>
 </body>
 </html>
