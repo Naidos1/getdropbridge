@@ -137,6 +137,33 @@
     .search{width:100%}.actions{width:100%}
     .row{grid-template-columns:1fr auto}.row .cell,.row .chev{display:none}.row.head{display:none}
   }
+  /* ===== light theme (26.12) ===== */
+  :root{--bg:#f3f8f6;--bg2:#f8fafc;--card:#ffffff;--card2:#ffffff;--line:#e6edf1;--line2:#d6e0e6;--ink:#0f172a;--muted:#5b6578;--dim:#94a3b8;--green:#16a34a;--green2:#16a34a;--sky:#0284c7;--violet:#7c3aed;--amber:#d97706;--pink:#db2777}
+  body{background:linear-gradient(180deg,#f3fbf6,#eef6fb) fixed}
+  body::before{background:radial-gradient(900px 500px at 90% -10%,rgba(34,197,94,.10),transparent 60%),radial-gradient(700px 400px at -10% 110%,rgba(14,165,233,.08),transparent 60%)}
+  ::-webkit-scrollbar-thumb{background:#cbd5e1}
+  .login{background:#fff;box-shadow:0 30px 80px rgba(15,23,42,.10)}
+  input,select,textarea{background:#fff}
+  .btn{color:#fff;background:linear-gradient(135deg,#16a34a,#0ea5e9);box-shadow:0 10px 26px rgba(22,163,74,.25)}
+  .btn.ghost{color:var(--ink);background:#fff}
+  .btn.ghost:hover{background:#f1f5f9}
+  aside{background:rgba(255,255,255,.75)}
+  .nav:hover{background:#f1f5f9}
+  .nav.on{background:linear-gradient(90deg,rgba(34,197,94,.14),rgba(34,197,94,.03))}
+  .nav .n{background:#eef2f6}
+  .nav.on .n{background:rgba(34,197,94,.15)}
+  .me button:hover{background:#f1f5f9}
+  .kpi,.panel{box-shadow:0 10px 30px rgba(15,23,42,.05)}
+  .kpi::after{opacity:.10}
+  .kpi:hover{box-shadow:0 18px 40px rgba(15,23,42,.08)}
+  .row:hover{background:#f8fbfd}
+  .chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+  .av{color:#fff}
+  .scrim{background:rgba(15,23,42,.25)}
+  .drawer{background:#fff;box-shadow:-30px 0 80px rgba(15,23,42,.15)}
+  .x{background:#f1f5f9}
+  .toast{background:#fff;box-shadow:0 20px 50px rgba(15,23,42,.15)}
+  .st::before{box-shadow:none}
 </style>
 </head>
 <body>
@@ -145,6 +172,7 @@
 <div class="drawer" id="drawer"></div>
 <div class="toast" id="toast"></div>
 <script>
+function host(t){const m=String(t||"").match(/https?:\/\/([^\/\s]+)/i);return m?m[1].replace(/^www\./,""):""}
 const API='https://script.google.com/macros/s/AKfycby-8JJfr1FOy-D8J5yW_DJTrAJSGApglLAqX_hqGA0qPnInJd9Bb__U4S_6DzbRyWtl/exec';
 let KEY=localStorage.getItem('dbk')||'', DATA=null, FILTER='all', Q='', OPEN=null;
 const app=document.getElementById('app');
@@ -233,7 +261,7 @@ function shell(loading){
       <div class="row head"><div>Lead</div><div>WhatsApp</div><div class="c-orders">Orders / day</div><div class="c-countries">Countries</div><div>Status</div><div></div></div>
       ${loading?'<div class="skel"></div><div class="skel"></div><div class="skel"></div>':
         rows.length?rows.map(l=>`<div class="row" onclick="openD(${l.row})">
-          <div class="who"><div class="av" style="background:${avc(l.name)}">${esc(ini(l.name))}</div><div style="min-width:0"><b>${esc(l.name)||'—'}</b><small>${esc(l.store||'No store')} · ${esc(l.date)}</small></div></div>
+          <div class="who"><div class="av" style="background:${avc(l.name)}">${esc(ini(l.name))}</div><div style="min-width:0"><b>${esc(l.name)||'—'}</b><small>${esc(l.store||host(l.products)||'—')} · ${esc(l.date)}</small></div></div>
           <div class="cell"><b>${esc(l.whatsapp)||'—'}</b></div>
           <div class="cell c-orders">${esc(l.orders)||'—'}</div>
           <div class="cell c-countries">${esc(l.countries)||'—'}</div>
@@ -258,7 +286,7 @@ function openD(row){
       <div class="grid2">
         <div class="info"><span>WhatsApp</span><b>${esc(l.whatsapp)||'—'}</b></div>
         <div class="info"><span>Orders / day</span><b>${esc(l.orders)||'—'}</b></div>
-        <div class="info"><span>Store</span><b>${l.store?`<a href="${esc(l.store)}" target="_blank" rel="noopener">${esc(l.store)}</a>`:'—'}</b></div>
+        <div class="info"><span>Store</span><b>${(l.store||host(l.products))?`<a href="${esc(l.store||('https://'+host(l.products)))}" target="_blank" rel="noopener">${esc(l.store||host(l.products))}</a>`:'—'}</b></div>
         <div class="info"><span>Countries</span><b>${esc(l.countries)||'—'}</b></div>
       </div>
       <div><div class="lbl">Products (${links.length})</div><div class="links">${links.length?links.map(u=>/^https?:\/\//.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${I.link}${esc(u)}</a>`:`<div class="info"><b>${esc(u)}</b></div>`).join(''):'<div class="info"><b>—</b></div>'}</div></div>

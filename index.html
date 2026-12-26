@@ -568,14 +568,13 @@
     <input type="text" name="website_hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
     <div class="two">
       <label><span class="en">Your name</span><span class="tr">Adınız</span><input name="name" required></label>
-      <label><span class="en">Store website</span><span class="tr">Mağaza siteniz</span><input name="store" placeholder="https://"></label>
+      <label><span class="en">WhatsApp (with country code)</span><span class="tr">WhatsApp (ülke koduyla)</span><input name="whatsapp" type="tel" required placeholder="+44 ..."></label>
     </div>
-    <label><span class="en">Product links (1–5)</span><span class="tr">Ürün linkleri (1–5)</span><textarea name="products" required placeholder="https://..."></textarea></label>
+    <label><span class="en">Product links from your store (1–5)</span><span class="tr">Mağazanızdaki ürün linkleri (1–5)</span><textarea name="products" required placeholder="https://yourstore.com/products/..."></textarea></label>
     <div class="two">
       <label><span class="en">Orders per day</span><span class="tr">Günlük sipariş</span><select name="orders"><option>0–5</option><option>5–20</option><option>20–50</option><option>50+</option></select></label>
       <label><span class="en">Countries you ship to</span><span class="tr">Gönderim ülkeleri</span><input name="countries" placeholder="UK, DE, US..."></label>
     </div>
-    <label><span class="en">WhatsApp number (with country code)</span><span class="tr">WhatsApp numaranız (ülke koduyla)</span><input name="whatsapp" type="tel" required placeholder="+44 ..."></label>
     <label class="consent"><input type="checkbox" required><span><span class="en">I agree that my details are shared with the sourcing agent so they can send me a quote. See the <a href="privacy.html">privacy note</a>.</span><span class="tr">Teklif alabilmem için bilgilerimin tedarik ajansıyla paylaşılmasını kabul ediyorum. <a href="privacy.html">Gizlilik notu</a>.</span></span></label>
     <button class="btn cta xl" id="qbtn" type="submit" style="justify-content:center;width:100%"><span class="en">Get my free quote</span><span class="tr">Ücretsiz teklifimi al</span><i class="arr">→</i></button>
     <div id="qok" style="display:none;background:var(--soft);color:#14532d;border-radius:10px;padding:14px;font-weight:600"><span class="en">Thank you! We received your request and will reply on WhatsApp soon.</span><span class="tr">Teşekkürler! Talebinizi aldık, kısa süre içinde WhatsApp'tan döneceğiz.</span></div>
